@@ -10,7 +10,7 @@ repo: sdk-internal https://github.com/bitwarden/sdk-internal/blob/3bc960095e35f0
 
 Part 2 (the TypeScript clients), page 2.6. [Back to the map of the clients](2-0-clients-map.md).
 
-Two words first. A **context** is one JavaScript runtime: the extension's background, one popup, one browser tab, the desktop app's main process, its renderer (the window), or one run of the CLI. **SDK IPC** is the newest of the three message systems: it is written in Rust in the SDK crate `bitwarden-ipc` and each context reaches it through a TypeScript class called `IpcService`.
+Two words first. A **context** is one JavaScript runtime: the extension's background, one popup, one browser tab, the desktop app's main process, its renderer (the window), or one run of the CLI. **SDK IPC** is the newer of the two message systems: it is written in Rust in the SDK crate `bitwarden-ipc` and each context reaches it through a TypeScript class called `IpcService`.
 
 - **Inside one app there is a hub.** In the browser extension the hub is the background. In the desktop app the hub is the main process. A popup can address only its own background. A web vault tab can address only the extension's background, through a content script, and nothing else.
 - **Between apps, everything goes through the desktop app.** The extension and the CLI each start a small helper program, `desktop_proxy`, which connects to a socket that the desktop main process listens on. So the picture is hub and spoke twice over: a hub per app, and the desktop app as the hub between apps.
@@ -94,7 +94,7 @@ A message that arrives from the socket addressed to anything other than `Desktop
 
 Arrows in the figure point from the side that opens the connection. Once a connection is open, messages go both ways along it. Browser differences: Firefox has everything except the web tab path. Safari has neither the web tab path nor the desktop link.
 
-<!-- chapter: Three systems at once -->
+<!-- chapter: Two systems, three sets of names -->
 
 The code has three sets of names for sending a message and two systems behind them. All three sets of names are in use at this commit. They are easy to confuse because the two older sets are one system.
 
