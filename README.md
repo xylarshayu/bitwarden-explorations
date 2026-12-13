@@ -22,6 +22,8 @@ The notes grew out of a few weeks of on-and-off poking around Bitwarden's public
 
 ## Reading the pages
 
+**Read them here: [xylarshayu.github.io/bitwarden-explorations](https://xylarshayu.github.io/bitwarden-explorations/).**
+
 The pages are written in markdown and meant to be read rendered: one HTML file each, which works offline and opens straight from disk. On GitHub the sources in [architecture/](architecture/) show the text and the links, and each figure as a block of plain text.
 
 ```sh
@@ -46,7 +48,7 @@ Not checked yet:
 
 - [ ] the build on Linux and on Windows
 - [ ] the pages and the read ticks in Firefox and Safari
-- [ ] a hosted copy of `site/`
+- [x] a hosted copy of `site/`: five pages loaded from the address above on 13 Dec 2026, not clicked through in a browser yet
 
 ## How far to trust this
 
