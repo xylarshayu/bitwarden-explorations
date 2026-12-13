@@ -1,0 +1,10 @@
+{
+  "dev": {
+    "proxyApi": "http://localhost:8088/api",
+    "proxyIdentity": "http://localhost:8088/identity",
+    "proxyEvents": "http://localhost:8088/events",
+    "proxyNotifications": "http://localhost:8088/notifications",
+    "proxyIcons": "http://localhost:8088/icons",
+    "port": 8080
+  }
+}
