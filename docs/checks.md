@@ -6,6 +6,7 @@ The pages were drafted by AI agents. This file records what has been done since 
 
 - **13 December 2026, every page.** A second agent, given one page and the checkouts at the pinned commits, re-read each statement against the code and the public docs, fixed what it found and reported counts. The table has its numbers. They are the agent's own counts of its own work, so read them as a rough guide to how much each draft needed, not as a measurement.
 - **13 December 2026, five pages and the conventions list.** A third agent read pages 2.5, 2.6, 2.8, 2.9 and 3.5 and [conventions.md](conventions.md) as someone who knows that code would, and checked about 260 statements. It found none wrong and four imprecise, and those are fixed. It also re-ran ten of the counts on those pages and they matched.
+- **14 December 2026, three statements found after the first pass.** Reading the same code for another page turned up three statements the passes above had let through, and each was checked against the pinned commits before it was changed. [Page 1.2](../architecture/1-2-life-of-one-secret.md) named ASP.NET's own password hasher where the server uses Bitwarden's `UserPasswordHasher`, which [page 1.3](../architecture/1-3-one-action-end-to-end.md) already said. [Page 2.6](../architecture/2-6-how-processes-talk.md) still spoke of three message systems in one sentence and one chapter title after the rest of the page had been corrected to two. [Page 3.3](../architecture/3-3-crypto-and-keys.md) gave a passkey's PRF output as the example for `SecretProtectedKeyEnvelope`, which passkey unlock does not use today. The table counts them.
 - **Counts on [page 1.4](../architecture/1-4-teams-and-ownership.md)** come from [`tools/codeowners-share.py`](../tools/codeowners-share.py), which anyone can run on the three checkouts.
 
 Nothing on the architecture pages has been run. [local-setup.md](local-setup.md) is the one page backed by a running build.
@@ -20,7 +21,7 @@ The last column is mine. I tick a page once I have read it closely against the c
 | --- | --- | --- | --- | --- | --- | --- |
 | [1.0 The whole system on one page](../architecture/1-0-the-whole.md) | 96 | 2 | 11 | 1 | 1 | |
 | [1.1 What Bitwarden does, and the apps people use it through](../architecture/1-1-product-and-surfaces.md) | 125 | 2 | 17 | 2 | 0 | |
-| [1.2 The life of one secret: what the server can and cannot see](../architecture/1-2-life-of-one-secret.md) | 112 | 5 | 15 | 2 | 1 | |
+| [1.2 The life of one secret: what the server can and cannot see](../architecture/1-2-life-of-one-secret.md) | 112 | 6 | 15 | 2 | 1 | |
 | [1.3 One action, end to end: log in, sync, unlock, edit, and the other device updates](../architecture/1-3-one-action-end-to-end.md) | 150 | 2 | 12 | 1 | 3 | |
 | [1.4 Teams, and who owns what](../architecture/1-4-teams-and-ownership.md) | 118 | 7 | 16 | 2 | 9 | |
 | [1.5 How a change ships](../architecture/1-5-how-a-change-ships.md) | 152 | 5 | 22 | 6 | 2 | |
@@ -32,7 +33,7 @@ The last column is mine. I tick a page once I have read it closely against the c
 | [2.3 The desktop app](../architecture/2-3-desktop.md) | 160 | 1 | 16 | 6 | 0 | |
 | [2.4 The web vault and the CLI](../architecture/2-4-web-and-cli.md) | 95 | 2 | 7 | 1 | 1 | |
 | [2.5 State and storage](../architecture/2-5-state-and-storage.md) | 96 | 2 | 11 | 1 | 0 | |
-| [2.6 How the processes talk to each other](../architecture/2-6-how-processes-talk.md) | 118 | 1 | 9 | 3 | 1 | |
+| [2.6 How the processes talk to each other](../architecture/2-6-how-processes-talk.md) | 118 | 2 | 9 | 3 | 1 | |
 | [2.7 Where a screen gets its data](../architecture/2-7-where-a-screen-gets-its-data.md) | 96 | 0 | 9 | 5 | 1 | |
 | [2.8 Config and feature flags](../architecture/2-8-config-and-feature-flags.md) | 80 | 1 | 12 | 2 | 2 | |
 | [2.9 The SDK, seen from TypeScript](../architecture/2-9-sdk-from-typescript.md) | 120 | 2 | 17 | 0 | 0 | |
@@ -40,7 +41,7 @@ The last column is mine. I tick a page once I have read it closely against the c
 | [3.0 The Rust SDK: a map](../architecture/3-0-sdk-map.md) | 100 | 2 | 13 | 4 | 3 | |
 | [3.1 Reading Rust as a TypeScript person](../architecture/3-1-reading-rust.md) | 86 | 2 | 10 | 1 | 1 | |
 | [3.2 One Rust codebase, three languages](../architecture/3-2-wasm-and-mobile.md) | 142 | 3 | 13 | 2 | 0 | |
-| [3.3 Crypto and the key store](../architecture/3-3-crypto-and-keys.md) | 118 | 2 | 13 | 4 | 3 | |
+| [3.3 Crypto and the key store](../architecture/3-3-crypto-and-keys.md) | 118 | 2 | 14 | 4 | 3 | |
 | [3.4 State, sync and the server API](../architecture/3-4-state-sync-api.md) | 100 | 3 | 16 | 4 | 3 | |
 | [3.5 IPC, the crate that lets Bitwarden apps talk to each other](../architecture/3-5-ipc.md) | 160 | 0 | 8 | 1 | 1 | |
 | [3.6 Logging and the Flight Recorder](../architecture/3-6-flight-recorder.md) | 96 | 4 | 11 | 3 | 2 | |
@@ -54,4 +55,4 @@ The last column is mine. I tick a page once I have read it closely against the c
 | [4.6 The server: cloud, self-hosted and licensed code](../architecture/4-6-cloud-self-hosted-licensed.md) | 150 | 5 | 8 | 3 | 7 | |
 | [The index](../architecture/0-start-here.md) | 62 | 1 | 4 | 0 | 0 | |
 | [Conventions](conventions.md) | 62 | 5 | 14 | 1 | 0 | |
-| **Total** | **4,195** | **95** | **450** | **79** | **63** | |
+| **Total** | **4,195** | **97** | **451** | **79** | **63** | |
