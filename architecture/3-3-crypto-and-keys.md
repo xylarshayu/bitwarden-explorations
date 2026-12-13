@@ -346,7 +346,7 @@ The safe module's README asks new features to use the types in `bitwarden-crypto
 - **`DataEnvelope`** seals a whole struct, such as one vault item, as one blob.
 - **`SymmetricKeyEnvelope`** wraps one symmetric key with another.
 - **`PasswordProtectedKeyEnvelope`** wraps a key with a password or PIN.
-- **`SecretProtectedKeyEnvelope`** wraps a key with a high-entropy secret, such as a passkey's PRF output.
+- **`SecretProtectedKeyEnvelope`** wraps a key with a high-entropy secret. Its namespaces name three uses at this commit: organization invite links, registration through an open invite, and Windows Hello unlock in the desktop app ([`secret_protected_key_envelope.rs`](https://github.com/bitwarden/sdk-internal/blob/3bc96009/crates/bitwarden-crypto/src/safe/secret_protected_key_envelope.rs#L527-L538)). Unlocking with a passkey does not use it today. There the key made from the passkey's PRF output decrypts a private key kept for that passkey, and that private key opens the user key. This is a rotateable key set ([`rotateable_key_set.rs`](https://github.com/bitwarden/sdk-internal/blob/3bc96009/crates/bitwarden-crypto/src/keys/rotateable_key_set.rs) in the SDK), and the clients still do it in TypeScript ([`webauthn-login.strategy.ts`](https://github.com/bitwarden/clients/blob/707d337e0a/libs/auth/src/common/login-strategies/webauthn-login.strategy.ts#L65-L90)).
 
 <!-- chapter: 5. Where keys still leave Rust -->
 

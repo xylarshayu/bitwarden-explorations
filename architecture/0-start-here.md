@@ -209,7 +209,7 @@ Evidence: [1.4](1-4-teams-and-ownership.md), chapter "How much of the server you
 | [3.0 The Rust SDK: a map](3-0-sdk-map.md) | What is the Rust SDK, what already runs in it, and how do its crates stack up? | 15 min |
 | [3.1 Reading Rust as a TypeScript person](3-1-reading-rust.md) | Which Rust idioms does the SDK lean on, seen from TypeScript? | 12 min |
 | [3.2 One Rust codebase, three languages](3-2-wasm-and-mobile.md) | How does one Rust codebase become a TypeScript package and a Swift and Kotlin library? | 18 min |
-| [3.3 Crypto and the key store](3-3-crypto-and-keys.md) | Where are the keys while the vault is unlocked, and how does code use a key without holding it? | 19 min |
+| [3.3 Crypto and the key store](3-3-crypto-and-keys.md) | Where are the keys while the vault is unlocked, and how does code use a key without holding it? | 20 min |
 | [3.4 State, sync and the server API](3-4-state-sync-api.md) | Where does the SDK keep data, who runs sync, and how does an SDK call reach the server? | 15 min |
 | [3.5 IPC, the crate that lets Bitwarden apps talk to each other](3-5-ipc.md) | Which Bitwarden processes can message which, and what does the Rust IPC crate do? | 23 min |
 | [3.6 Logging and the Flight Recorder](3-6-flight-recorder.md) | How does the SDK log, and what does the Flight Recorder keep? | 15 min |
