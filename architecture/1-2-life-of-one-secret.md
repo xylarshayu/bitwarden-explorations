@@ -125,7 +125,7 @@ changed: The readable item now exists on two devices, and still nowhere else.
 
 - **The KDF has two choices (FACT):** PBKDF2-SHA256 with 600,000 iterations by default, or Argon2id with 6 iterations, 32 MiB of memory and parallelism 4 by default. Both sets of defaults are in [`kdf.rs`](https://github.com/bitwarden/sdk-internal/blob/3bc960095e35f0adfcfe4d24079a9cebe1b10481/crates/bitwarden-crypto/src/keys/kdf.rs).
 - **The salt is usually the email (FACT):** it is trimmed and lowercased. The server now also has a `MasterPasswordSalt` column, and uses it when it is set, so the salt no longer has to be the email. See `GetMasterPasswordSalt` in [`User.cs`](https://github.com/bitwarden/server/blob/98d3ed2bdcdba92612674ea048b3d8a64c9ca890/src/Core/Entities/User.cs).
-- **The server hashes the hash again (FACT):** it stores the result of ASP.NET's `PasswordHasher` over the hash it receives. A code comment in [`MasterPasswordService.cs`](https://github.com/bitwarden/server/blob/98d3ed2bdcdba92612674ea048b3d8a64c9ca890/src/Core/Auth/UserFeatures/UserMasterPassword/MasterPasswordService.cs) calls the stored value a "hash-of-hash".
+- **The server hashes the hash again (FACT):** it stores the result of a second hash over the hash it receives. The hasher sits in ASP.NET Identity's password hasher slot, but it is Bitwarden's own [`UserPasswordHasher`](https://github.com/bitwarden/server/blob/98d3ed2bdcdba92612674ea048b3d8a64c9ca890/src/Core/KeyManagement/PasswordHashing/UserPasswordHasher.cs), which calls the package `Bitwarden.Server.Sdk.PasswordHashing`. A code comment in [`MasterPasswordService.cs`](https://github.com/bitwarden/server/blob/98d3ed2bdcdba92612674ea048b3d8a64c9ca890/src/Core/Auth/UserFeatures/UserMasterPassword/MasterPasswordService.cs) calls the stored value a "hash-of-hash".
 - **Old items may have no cipher key (FACT):** for those, the SDK falls back to the user key (or the organization key) directly (`decrypt_cipher_key` in [`cipher.rs`](https://github.com/bitwarden/sdk-internal/blob/3bc960095e35f0adfcfe4d24079a9cebe1b10481/crates/bitwarden-vault/src/cipher/cipher.rs)). Every item the SDK encrypts today gets one (`load_cipher_key_slot`).
 - **Attachments add one more layer (FACT):** newer attachments each have their own key, wrapped by the cipher key. Older attachments without a key are encrypted with the cipher key directly.
 
@@ -297,7 +297,7 @@ For the key store, `PureCrypto` and how WebAssembly is loaded, see part 3, [the 
 ## Not checked
 
 - Which of the V2 pieces are in a released build, and what the live feature flag values are.
-- The exact algorithm inside ASP.NET's `PasswordHasher` (framework code, not read).
+- The exact algorithm inside the `Bitwarden.Server.Sdk.PasswordHashing` package (its code is not in the `server` repo, not read).
 - The macOS and mobile biometrics code and the Key Connector server.
 - Whether every server write path to `User.Key` and `User.MasterPassword` applies the data-protection layer.
 - How an item is re-wrapped when it moves from a personal vault to an organization.
