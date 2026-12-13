@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250">
+  <text x="10" y="24" font-weight="600">Readable</text>
+  <text x="206" y="24" font-weight="600">Locked</text>
+  <text x="252" y="24" class="muted">the same item, safe to store and to send</text>
+  <g data-role="guide"><path d="M169 12V238"/></g>
+  <g data-part="view"><rect class="box" x="10" y="40" width="122" height="74" rx="4"/><text x="71" y="65" text-anchor="middle" font-weight="600">On a screen</text><text x="71" y="81" text-anchor="middle" class="mono">CipherView</text><text x="71" y="97" text-anchor="middle" class="muted">every field</text></g>
+  <g data-part="domain"><rect class="box" x="206" y="40" width="122" height="74" rx="4"/><text x="267" y="65" text-anchor="middle" font-weight="600">In the app</text><text x="267" y="81" text-anchor="middle" class="mono">Cipher</text><text x="267" y="97" text-anchor="middle" class="muted">locked fields</text></g>
+  <g data-part="wire"><rect class="box" x="402" y="40" width="122" height="74" rx="4"/><text x="463" y="65" text-anchor="middle" font-weight="600">Sent</text><text x="463" y="81" text-anchor="middle" class="mono">CipherRequest</text><text x="463" y="97" text-anchor="middle" class="mono">CipherResponse</text></g>
+  <g data-part="row"><rect class="box" x="588" y="40" width="122" height="74" rx="4"/><text x="649" y="65" text-anchor="middle" font-weight="600">On the server</text><text x="649" y="81" text-anchor="middle" class="mono">Cipher</text><text x="649" y="97" text-anchor="middle" class="muted">one table row</text></g>
+  <g data-part="list"><rect class="box" x="10" y="160" width="122" height="74" rx="4"/><text x="71" y="185" text-anchor="middle" font-weight="600">In a list</text><text x="71" y="201" text-anchor="middle" class="mono">CipherListView</text><text x="71" y="217" text-anchor="middle" class="muted">for lists and search</text></g>
+  <g data-part="data"><rect class="box" x="402" y="160" width="122" height="74" rx="4"/><text x="463" y="185" text-anchor="middle" font-weight="600">Stored</text><text x="463" y="201" text-anchor="middle" class="mono">CipherData</text><text x="463" y="217" text-anchor="middle" class="muted">on the device</text></g>
+  <g data-part="e-crypt"><path data-flow="" d="M132 77L206 77"/><path d="M199 81L206 77L199 73"/><path d="M139 73L132 77L139 81"/><rect class="box" style="stroke:none" x="143" y="56" width="52" height="16"/><text x="169" y="68" text-anchor="middle" class="muted">the SDK</text></g>
+  <g data-part="e-send"><path data-flow="" d="M328 77L402 77"/><path d="M395 81L402 77L395 73"/><text x="365" y="68" text-anchor="middle" class="muted">an import</text></g>
+  <g data-part="e-row"><path data-flow="" d="M524 77L588 77"/><path d="M581 81L588 77L581 73"/><path d="M531 73L524 77L531 81"/></g>
+  <g data-part="e-recv"><path data-flow="" d="M463 114L463 160"/><path d="M459 153L463 160L467 153"/><text x="473" y="142" text-anchor="start" class="muted">what comes back</text></g>
+  <g data-part="e-store"><path data-flow="" d="M402 185L298 185L298 114"/><path d="M302 121L298 114L294 121"/><path d="M395 189L402 185L395 181"/></g>
+  <g data-part="e-list"><path data-flow="" d="M236 114L236 210L132 210"/><path d="M139 206L132 210L139 214"/><rect class="box" style="stroke:none" x="143" y="189" width="52" height="16"/><text x="169" y="201" text-anchor="middle" class="muted">the SDK</text></g>
+</svg>

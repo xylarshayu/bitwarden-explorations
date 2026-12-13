@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 432">
+  <g data-role="hidden"><rect x="16" y="16" width="468" height="348" rx="8"/></g>
+  <text x="28" y="36" class="muted">Popup (its own JavaScript context)</text>
+  <g data-part="call"><rect class="box" x="28" y="44" width="220" height="58" rx="4"/><text x="40" y="66" font-weight="600">Code in the popup</text><text x="40" y="84" class="muted mono">logService.info(...)</text></g>
+  <g data-part="cls"><rect class="box" x="28" y="122" width="220" height="58" rx="4"/><text x="40" y="144" font-weight="600" class="mono">ConsoleLogService</text><text x="40" y="162" class="muted">prints, and copies to the recorder</text></g>
+  <g data-part="rec"><rect class="box" x="28" y="200" width="220" height="58" rx="4"/><text x="40" y="222" font-weight="600" class="mono">FlightRecorderLogRecorder</text><text x="40" y="240" class="muted">waits for the SDK and the flag</text></g>
+  <g data-part="pbuf"><rect class="box" x="28" y="278" width="220" height="74" rx="4"/><text x="40" y="300" font-weight="600">SDK in the popup</text><text x="40" y="318" class="muted">adds its own Rust events,</text><text x="40" y="334" class="muted">forwards instead of keeping</text></g>
+  <g data-part="console"><rect class="box" x="276" y="122" width="196" height="58" rx="4"/><text x="288" y="144" font-weight="600">Console</text><text x="288" y="162" class="muted">DevTools of the popup</text></g>
+  <g data-part="dialog"><rect class="box" x="276" y="200" width="196" height="58" rx="4"/><text x="288" y="222" font-weight="600">Troubleshooting dialog</text><text x="288" y="240" class="muted">the user clicks Download</text></g>
+  <g data-part="csv"><path class="box" d="M276 278h184l12 12v62h-196z"/><path d="M460 278v12h12"/><text x="288" y="300" font-weight="600">Diagnostic report</text><text x="288" y="318" class="muted">a CSV file the user</text><text x="288" y="334" class="muted">sends to support by hand</text></g>
+  <g data-role="hidden"><rect x="524" y="16" width="260" height="348" rx="8"/></g>
+  <text x="536" y="36" class="muted">Background</text>
+  <g data-part="bown"><rect class="box" x="536" y="44" width="236" height="74" rx="4"/><text x="548" y="66" font-weight="600">The background's own events</text><text x="548" y="84" class="muted">Rust code in its SDK,</text><text x="548" y="100" class="muted">its LogService calls</text></g>
+  <g data-part="bbuf" data-accent><rect class="box" x="536" y="200" width="236" height="110" rx="4"/><text x="548" y="222" font-weight="600">Flight Recorder buffer</text><text x="548" y="240" class="muted">the last 1,000 events,</text><text x="548" y="256" class="muted">in memory only; forwarded</text><text x="548" y="272" class="muted">events labelled on arrival</text></g>
+  <g data-part="e-log"><path data-flow d="M138 102L138 122"/><path d="M134 115L138 122L142 115"/></g>
+  <g data-part="e-console"><path data-flow d="M248 151L276 151"/><path d="M269 155L276 151L269 147"/></g>
+  <g data-part="e-tee"><path data-flow d="M138 180L138 200"/><path d="M134 193L138 200L142 193"/></g>
+  <g data-part="e-write"><path data-flow d="M138 258L138 278"/><path d="M134 271L138 278L142 271"/></g>
+  <g data-part="e-batch"><path data-flow d="M110 352L110 412L680 412L680 310"/><path d="M684 317L680 310L676 317"/><text x="396" y="404" text-anchor="middle" class="muted">a batch at most every 250 ms, over IPC</text></g>
+  <g data-part="e-read-ipc"><path data-flow d="M190 352L190 384L610 384L610 310"/><path d="M614 317L610 310L606 317"/><path d="M194 359L190 352L186 359"/><text x="400" y="378" text-anchor="middle" class="muted">read request and answer, over IPC</text></g>
+  <g data-part="e-own"><path data-flow d="M654 118L654 200"/><path d="M650 193L654 200L658 193"/></g>
+  <g data-part="e-read"><path data-flow d="M276 229L262 229L262 315L248 315"/><path d="M255 311L248 315L255 319"/><path d="M269 233L276 229L269 225"/></g>
+  <g data-part="e-csv"><path data-flow d="M374 258L374 278"/><path d="M370 271L374 278L378 271"/></g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <g data-part="ld"><rect class="box" x="16" y="44" width="180" height="84" rx="4"/><text x="28" y="66" font-weight="600">LaunchDarkly</text><text x="28" y="84" class="muted">an outside service that</text><text x="28" y="100" class="muted">holds the flag rules</text></g>
+  <g data-part="api"><rect class="box" x="16" y="176" width="180" height="104" rx="4"/><text x="28" y="198" font-weight="600">Bitwarden API server</text><text x="28" y="216" class="muted mono">GET /config</text><text x="28" y="232" class="muted">sends only the flags</text><text x="28" y="248" class="muted">it knows by name</text></g>
+  <g data-part="e-ld"><path data-flow d="M106 128L106 176"/><path d="M102 169L106 176L110 169"/><text x="116" y="156" text-anchor="start" class="muted">cloud only</text></g>
+  <g data-role="hidden"><rect x="236" y="16" width="548" height="368" rx="8"/></g>
+  <text x="248" y="36" class="muted">One client context</text>
+  <g data-part="enum"><rect class="box" x="252" y="44" width="200" height="84" rx="4"/><text x="264" y="66" font-weight="600">The flag list</text><text x="264" y="84" class="muted mono">FeatureFlag</text><text x="264" y="100" class="muted">a key and a default each</text></g>
+  <g data-part="cfg" data-accent><rect class="box" x="252" y="176" width="200" height="104" rx="4"/><text x="264" y="198" font-weight="600">ConfigService</text><text x="264" y="216" class="muted">fetches, saves,</text><text x="264" y="232" class="muted">works out each flag</text></g>
+  <g data-part="disk"><path class="box" d="M252 311a100 7 0 0 1 200 0v58a100 7 0 0 1 -200 0z"/><path d="M252 311a100 7 0 0 0 200 0"/><text x="264" y="338" font-weight="600">Saved config</text><text x="264" y="356" class="muted">per server, per user</text></g>
+  <g data-part="ovr"><rect class="box" x="520" y="44" width="248" height="84" rx="4"/><text x="532" y="66" font-weight="600">Local overrides</text><text x="532" y="84" class="muted">written by the automation driver;</text><text x="532" y="100" class="muted">they beat the server's value</text></g>
+  <g data-part="code"><rect class="box" x="520" y="176" width="248" height="104" rx="4"/><text x="532" y="198" font-weight="600">Feature code</text><text x="532" y="216" class="muted mono">getFeatureFlag$(flag)</text><text x="532" y="232" class="muted">a stream of the value, or</text><text x="532" y="248" class="muted">a promise for one read</text></g>
+  <g data-part="sdk"><rect class="box" x="520" y="304" width="248" height="72" rx="4"/><text x="532" y="326" font-weight="600">The SDK client</text><text x="532" y="344" class="muted">gets the true/false flags</text><text x="532" y="360" class="muted">when it is created</text></g>
+  <g data-part="e-fetch"><path data-flow d="M196 228L252 228"/><path d="M245 232L252 228L245 224"/><path d="M203 224L196 228L203 232"/></g>
+  <g data-part="e-enum"><path data-flow d="M352 128L352 176"/><path d="M348 169L352 176L356 169"/></g>
+  <g data-part="e-disk"><path data-flow d="M352 280L352 304"/><path d="M348 297L352 304L356 297"/><path d="M356 287L352 280L348 287"/></g>
+  <g data-part="e-ovr"><path data-flow d="M520 86L486 86L486 204L452 204"/><path d="M459 200L452 204L459 208"/></g>
+  <g data-part="e-code"><path data-flow d="M452 240L520 240"/><path d="M513 244L520 240L513 236"/></g>
+  <g data-part="e-sdk"><path data-flow d="M420 280L420 292L486 292L486 340L520 340"/><path d="M513 344L520 340L513 336"/></g>
+</svg>

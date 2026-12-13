@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 344">
+  <text x="16" y="28" font-weight="600">What the code declares</text>
+  <g data-part="bucket"><rect class="box" x="16" y="44" width="232" height="104" rx="4"/><text x="28" y="66" font-weight="600" class="mono">StateDefinition</text><text x="28" y="84" class="muted">a named group and where it goes</text><text x="28" y="100" class="muted mono">"ciphers", "disk",</text><text x="28" y="116" class="muted mono">{ web: "memory" }</text></g>
+  <g data-part="keydef"><rect class="box" x="16" y="176" width="232" height="122" rx="4"/><text x="28" y="198" font-weight="600" class="mono">UserKeyDefinition</text><text x="28" y="216" class="muted">one value in that group,</text><text x="28" y="232" class="muted">kept per user</text><text x="28" y="248" class="muted mono">"ciphers"</text><text x="28" y="264" class="muted mono">clearOn: ["logout"]</text></g>
+  <g data-part="key" data-accent><rect class="box" x="280" y="122" width="244" height="76" rx="4"/><text x="292" y="144" font-weight="600">The storage key</text><text x="292" y="162" class="muted mono">user_&lt;userId&gt;_ciphers_ciphers</text></g>
+  <g data-part="e-bucket"><path data-flow d="M248 96L264 96L264 146L280 146"/><path d="M273 150L280 146L273 142"/></g>
+  <g data-part="e-keydef"><path data-flow d="M248 236L264 236L264 174L280 174"/><path d="M273 178L280 174L273 170"/></g>
+  <text x="564" y="28" font-weight="600">Where that key is kept</text>
+  <g data-part="ext"><rect class="box" x="564" y="44" width="220" height="62" rx="4"/><text x="576" y="66" font-weight="600">Browser extension</text><text x="576" y="84" class="muted mono">chrome.storage.local</text></g>
+  <g data-part="desktop"><rect class="box" x="564" y="118" width="220" height="62" rx="4"/><text x="576" y="140" font-weight="600">Desktop</text><text x="576" y="158" class="muted">data.json, written by main</text></g>
+  <g data-part="cli"><rect class="box" x="564" y="192" width="220" height="62" rx="4"/><text x="576" y="214" font-weight="600">CLI</text><text x="576" y="232" class="muted">data.json, behind a lock file</text></g>
+  <g data-part="web"><rect class="box" x="564" y="266" width="220" height="62" rx="4"/><text x="576" y="288" font-weight="600">Web vault</text><text x="576" y="306" class="muted">JavaScript memory only</text></g>
+  <g data-part="e-ext"><path data-flow d="M524 138L540 138L540 75L564 75"/><path d="M557 79L564 75L557 71"/></g>
+  <g data-part="e-desktop"><path data-flow d="M524 152L564 152"/><path d="M557 156L564 152L557 148"/></g>
+  <g data-part="e-cli"><path data-flow d="M524 168L552 168L552 223L564 223"/><path d="M557 227L564 223L557 219"/></g>
+  <g data-part="e-web"><path data-flow d="M524 184L540 184L540 297L564 297"/><path d="M557 301L564 297L557 293"/></g>
+  <text x="402" y="232" text-anchor="middle" class="muted">Each client's</text>
+  <text x="402" y="250" text-anchor="middle" class="mono">StorageServiceProvider</text>
+  <text x="402" y="268" text-anchor="middle" class="muted">turns the location</text>
+  <text x="402" y="286" text-anchor="middle" class="muted">into a real store.</text>
+</svg>

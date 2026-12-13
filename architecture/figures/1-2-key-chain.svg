@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484">
+  <text x="16" y="28" font-weight="600">On your device</text>
+  <text x="16" y="44" class="muted">keys stay on the device</text>
+  <text x="420" y="28" font-weight="600">On the Bitwarden server</text>
+  <text x="420" y="44" class="muted">in the database</text>
+  <g data-role="hidden"><path d="M406 16V472"/></g>
+  <g data-part="password"><rect class="box" x="16" y="60" width="176" height="40" rx="4"/><circle class="solid" cx="27" cy="80" r="1.4"/><circle class="solid" cx="32" cy="80" r="1.4"/><circle class="solid" cx="37" cy="80" r="1.4"/><text x="48" y="84" font-weight="600">master password</text></g>
+  <g data-part="masterkey"><rect class="box" x="16" y="132" width="176" height="40" rx="4"/><circle cx="27" cy="152" r="3.5"/><path d="M30.5 152H40M36 152v3.5M39 152v3"/><text x="48" y="156" font-weight="600">master key</text></g>
+  <g data-part="stretched"><rect class="box" x="16" y="204" width="176" height="40" rx="4"/><circle cx="27" cy="224" r="3.5"/><path d="M30.5 224H40M36 224v3.5M39 224v3"/><text x="48" y="228" font-weight="600">stretched master key</text></g>
+  <g data-part="userkey"><rect class="box" x="16" y="276" width="176" height="40" rx="4"/><circle cx="27" cy="296" r="3.5"/><path d="M30.5 296H40M36 296v3.5M39 296v3"/><text x="48" y="300" font-weight="600">user key</text></g>
+  <g data-part="cipherkey"><rect class="box" x="16" y="348" width="176" height="40" rx="4"/><circle cx="27" cy="368" r="3.5"/><path d="M30.5 368H40M36 368v3.5M39 368v3"/><text x="48" y="372" font-weight="600">cipher key</text></g>
+  <g data-part="item"><rect class="box" x="16" y="420" width="176" height="44" rx="4"/><path d="M27 428h7l3 3v9h-10z"/><path class="muted" d="M29 433h6M29 436h6"/><text x="48" y="438" font-weight="600">Login item</text><text x="48" y="454" class="muted">name, username, password</text></g>
+  <g data-part="e-kdf"><path data-flow="" d="M104 100L104 132"/><path d="M100 125L104 132L108 125"/><text x="118" y="120" text-anchor="start" class="muted mono">KDF</text></g>
+  <g data-part="e-stretch"><path data-flow="" d="M104 172L104 204"/><path d="M100 197L104 204L108 197"/><text x="118" y="192" text-anchor="start" class="muted mono">HKDF</text></g>
+  <g data-part="e-uk"><path data-flow="" d="M104 244L104 276"/><path d="M100 269L104 276L108 269"/><circle class="solid" cx="104" cy="260" r="2.5"/></g>
+  <g data-part="e-ck"><path data-flow="" d="M104 316L104 348"/><path d="M100 341L104 348L108 341"/><circle class="solid" cx="104" cy="332" r="2.5"/></g>
+  <g data-part="e-item"><path data-flow="" d="M104 388L104 420"/><path d="M100 413L104 420L108 413"/><circle class="solid" cx="104" cy="404" r="2.5"/></g>
+  <g data-part="hash"><rect class="box" x="220" y="132" width="172" height="40" rx="4"/><text x="306" y="156" text-anchor="middle" font-weight="600">master password hash</text></g>
+  <g data-part="e-hash"><path data-flow="" d="M192 152L220 152"/><path d="M213 156L220 152L213 148"/></g>
+  <g data-part="e-send"><path data-flow="" d="M392 152L420 152"/><path d="M413 156L420 152L413 148"/></g>
+  <g data-part="r-ukey"><path d="M420 184L208 184L208 260L104 260"/></g>
+  <g data-part="r-ckey" data-future="hidden"><path d="M420 332L104 332"/></g>
+  <g data-part="r-data" data-future="hidden"><path d="M420 404L104 404"/></g>
+  <g data-part="user"><rect class="box" x="420" y="72" width="284" height="128" rx="4"/><path class="muted" d="M420 104H704"/><text x="432" y="93" font-weight="600">User row</text><text x="692" y="93" text-anchor="end" class="muted mono">dbo.User</text></g>
+  <g data-part="u-plain"><rect class="box" style="stroke:none" x="421" y="105" width="282" height="30"/><path d="M429 121q7 -8 14 0q-7 8 -14 0z"/><circle class="solid" cx="436" cy="121" r="1.8"/><text x="452" y="124" class="mono">Email, KdfIterations</text><text x="692" y="124" text-anchor="end" class="muted">readable</text></g>
+  <g data-part="u-hash"><rect class="box" style="stroke:none" x="421" y="137" width="282" height="30"/><path d="M434 147l-2 10M440 147l-2 10M430 150h12M429 154h12"/><text x="452" y="156" class="mono">MasterPassword</text><text x="692" y="156" text-anchor="end" class="muted">a hash of the hash</text></g>
+  <g data-part="u-key"><rect class="box" style="stroke:none" x="421" y="169" width="282" height="30"/><rect x="431" y="182" width="10" height="8" rx="1.5"/><path d="M433 182v-2.5a3 3 0 0 1 6 0v2.5"/><text x="452" y="188" class="mono">Key</text><text x="692" y="188" text-anchor="end" class="muted">the user key, locked</text></g>
+  <g data-part="cipher" data-future="hidden"><rect class="box" x="420" y="286" width="284" height="136" rx="4"/><path class="muted" d="M420 314H704"/><text x="432" y="305" font-weight="600">Cipher row</text><text x="692" y="305" text-anchor="end" class="muted mono">dbo.Cipher</text></g>
+  <g data-part="c-key" data-future="hidden"><rect class="box" style="stroke:none" x="421" y="317" width="282" height="30"/><rect x="431" y="330" width="10" height="8" rx="1.5"/><path d="M433 330v-2.5a3 3 0 0 1 6 0v2.5"/><text x="452" y="336" class="mono">Key</text><text x="692" y="336" text-anchor="end" class="muted">the cipher key, locked</text></g>
+  <g data-part="c-plain" data-future="hidden"><rect class="box" style="stroke:none" x="421" y="353" width="282" height="30"/><path d="M429 369q7 -8 14 0q-7 8 -14 0z"/><circle class="solid" cx="436" cy="369" r="1.8"/><text x="452" y="372" class="mono">Type, RevisionDate</text><text x="692" y="372" text-anchor="end" class="muted">readable</text></g>
+  <g data-part="c-data" data-future="hidden"><rect class="box" style="stroke:none" x="421" y="389" width="282" height="30"/><rect x="431" y="402" width="10" height="8" rx="1.5"/><path d="M433 402v-2.5a3 3 0 0 1 6 0v2.5"/><text x="452" y="408" class="mono">Data</text><text x="692" y="408" text-anchor="end" class="muted">the fields, locked</text></g>
+</svg>

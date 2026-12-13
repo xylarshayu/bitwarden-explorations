@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 232">
+  <g data-part="pipe"><rect class="box" x="8" y="8" width="704" height="216" rx="4"/><text x="20" y="30" font-weight="600">The platform's own pipe</text><text x="700" y="30" text-anchor="end" class="muted">postMessage, runtime port, native messaging, Electron channel</text></g>
+  <g data-part="wrapper"><rect class="box" x="24" y="44" width="672" height="168" rx="4"/><text x="36" y="66" font-weight="600" class="mono">{ type: "bitwarden-ipc-message", message }</text><text x="684" y="66" text-anchor="end" class="muted">plain JSON, written by TypeScript</text></g>
+  <g data-part="header"><rect class="box" x="40" y="80" width="640" height="120" rx="4"/><text x="52" y="102" font-weight="600" class="mono">destination, topic</text><text x="668" y="102" text-anchor="end" class="muted">readable by every relay on the way</text></g>
+  <g data-part="payload" data-accent><rect class="box" x="56" y="116" width="608" height="72" rx="4"/><text x="68" y="138" font-weight="600" class="mono">payload</text><text x="652" y="138" text-anchor="end" class="muted">a Noise frame: after the handshake, encrypted bytes for the two ends</text></g>
+  <text x="68" y="172" class="muted">inside: an RPC request or reply, a typed message, or a fragment of one</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452">
+  <g data-role="guide"><path d="M16 8h328v336h-328z"/></g>
+  <text x="28" y="30" font-weight="600">iPhone app</text>
+  <text x="332" y="30" text-anchor="end" class="muted">Swift</text>
+  <g data-part="i-screen"><rect class="box" x="28" y="44" width="304" height="60" rx="4"/><text x="40" y="70" font-weight="600">Screen</text><text x="40" y="86" class="muted">a SwiftUI View and its Processor</text></g>
+  <g data-part="i-core"><rect class="box" x="28" y="140" width="304" height="76" rx="4"/><text x="40" y="166" font-weight="600">Repositories and Services</text><text x="40" y="182" class="muted">what screens ask for, and</text><text x="40" y="198" class="muted">the single jobs behind it</text></g>
+  <g data-part="i-store"><path class="box" d="M28 263a64 7 0 0 1 128 0v62a64 7 0 0 1 -128 0z"/><path d="M28 263a64 7 0 0 0 128 0"/><text x="40" y="288" font-weight="600">Storage</text><text x="40" y="304" class="muted">Core Data,</text><text x="40" y="320" class="muted">Keychain</text></g>
+  <g data-part="i-http"><rect class="box" x="204" y="256" width="128" height="76" rx="4"/><text x="216" y="282" font-weight="600">HTTP</text><text x="216" y="298" class="muted">URLSession,</text><text x="216" y="314" class="muted">to the server</text></g>
+  <g data-part="i-e-ask"><path data-flow="" d="M180 104L180 140"/><path d="M176 133L180 140L184 133"/><text x="190" y="127" text-anchor="start" class="muted">asks</text></g>
+  <g data-part="i-e-save"><path data-flow="" d="M92 216L92 256"/><path d="M88 249L92 256L96 249"/><text x="102" y="241" text-anchor="start" class="muted">saves</text></g>
+  <g data-part="i-e-send"><path data-flow="" d="M268 216L268 256"/><path d="M264 249L268 256L272 249"/><text x="258" y="241" text-anchor="end" class="muted">sends</text></g>
+  <g data-part="i-e-sdk"><path data-flow="" d="M180 216L180 380"/><path d="M176 373L180 380L184 373"/><text x="190" y="366" text-anchor="start" class="muted">encrypt, decrypt</text></g>
+  <g data-role="guide"><path d="M376 8h328v336h-328z"/></g>
+  <text x="388" y="30" font-weight="600">Android app</text>
+  <text x="692" y="30" text-anchor="end" class="muted">Kotlin</text>
+  <g data-part="a-screen"><rect class="box" x="388" y="44" width="304" height="60" rx="4"/><text x="400" y="70" font-weight="600">Screen</text><text x="400" y="86" class="muted">a Compose Screen and its ViewModel</text></g>
+  <g data-part="a-core"><rect class="box" x="388" y="140" width="304" height="76" rx="4"/><text x="400" y="166" font-weight="600">Repositories and Managers</text><text x="400" y="182" class="muted">what screens ask for, and</text><text x="400" y="198" class="muted">the single jobs behind it</text></g>
+  <g data-part="a-store"><path class="box" d="M388 263a64 7 0 0 1 128 0v62a64 7 0 0 1 -128 0z"/><path d="M388 263a64 7 0 0 0 128 0"/><text x="400" y="288" font-weight="600">Storage</text><text x="400" y="304" class="muted">Room,</text><text x="400" y="320" class="muted">Keystore</text></g>
+  <g data-part="a-http"><rect class="box" x="564" y="256" width="128" height="76" rx="4"/><text x="576" y="282" font-weight="600">HTTP</text><text x="576" y="298" class="muted">Retrofit,</text><text x="576" y="314" class="muted">to the server</text></g>
+  <g data-part="a-e-ask"><path data-flow="" d="M540 104L540 140"/><path d="M536 133L540 140L544 133"/><text x="550" y="127" text-anchor="start" class="muted">asks</text></g>
+  <g data-part="a-e-save"><path data-flow="" d="M452 216L452 256"/><path d="M448 249L452 256L456 249"/><text x="462" y="241" text-anchor="start" class="muted">saves</text></g>
+  <g data-part="a-e-send"><path data-flow="" d="M628 216L628 256"/><path d="M624 249L628 256L632 249"/><text x="618" y="241" text-anchor="end" class="muted">sends</text></g>
+  <g data-part="a-e-sdk"><path data-flow="" d="M540 216L540 380"/><path d="M536 373L540 380L544 373"/><text x="550" y="366" text-anchor="start" class="muted">encrypt, decrypt</text></g>
+  <g data-part="sdk"><rect class="box" x="96" y="380" width="528" height="60" rx="4"/><circle cx="120" cy="402" r="3"/><path d="M120 396v2M120 406v2M114 402h2M124 402h2M115.8 397.8l1.4 1.4M122.8 404.8l1.4 1.4M115.8 406.2l1.4 -1.4M122.8 399.2l1.4 -1.4"/><text x="136" y="406" font-weight="600">Rust SDK</text><text x="136" y="424" class="muted">the same library the other apps load, built for phones</text></g>
+</svg>

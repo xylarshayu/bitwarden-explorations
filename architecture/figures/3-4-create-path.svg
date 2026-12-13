@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 468">
+<g data-role="hidden"><rect x="8" y="8" width="224" height="452" rx="8" fill="none"/></g>
+<text x="20" y="28" class="muted">TypeScript</text>
+<g data-role="hidden"><rect x="244" y="8" width="272" height="452" rx="8" fill="none"/></g>
+<text x="256" y="28" class="muted">Rust SDK (WASM)</text>
+<g data-role="hidden"><rect x="528" y="8" width="184" height="452" rx="8" fill="none"/></g>
+<text x="540" y="28" class="muted">Server</text>
+<g data-part="svc"><rect class="box" x="20" y="44" width="200" height="48" rx="4"/><text x="120" y="64" text-anchor="middle" font-weight="600">CipherService</text><text x="120" y="80" text-anchor="middle" class="mono muted">createWithServer(view)</text></g>
+<g data-part="token"><rect class="box" x="20" y="260" width="200" height="48" rx="4"/><text x="120" y="280" text-anchor="middle" font-weight="600">JsTokenProvider</text><text x="120" y="296" text-anchor="middle" class="mono muted">get_access_token()</text></g>
+<g data-part="repo"><rect class="box" x="20" y="332" width="200" height="48" rx="4"/><text x="120" y="352" text-anchor="middle" font-weight="600">RepositoryRecord</text><text x="120" y="368" text-anchor="middle" class="mono muted">set(id, cipher)</text></g>
+<g data-part="state" data-accent=""><rect class="box" x="20" y="404" width="200" height="48" rx="4"/><text x="120" y="424" text-anchor="middle" font-weight="600">StateProvider</text><text x="120" y="440" text-anchor="middle" class="mono muted">ENCRYPTED_CIPHERS</text></g>
+<g data-part="create"><rect class="box" x="272" y="44" width="232" height="48" rx="4"/><text x="388" y="64" text-anchor="middle" font-weight="600">CiphersClient</text><text x="388" y="80" text-anchor="middle" class="mono muted">.create(request)</text></g>
+<g data-part="keystore"><rect class="box" x="384" y="116" width="120" height="48" rx="4"/><text x="444" y="136" text-anchor="middle" font-weight="600">KeyStore</text><text x="444" y="152" text-anchor="middle" class="muted">encrypt, decrypt</text></g>
+<g data-part="api"><rect class="box" x="272" y="188" width="232" height="48" rx="4"/><text x="388" y="208" text-anchor="middle" font-weight="600">generated API binding</text><text x="388" y="224" text-anchor="middle" class="mono muted">ciphers_api().post()</text></g>
+<g data-part="mw"><rect class="box" x="272" y="260" width="232" height="48" rx="4"/><text x="388" y="280" text-anchor="middle" font-weight="600">auth middleware</text><text x="388" y="296" text-anchor="middle" class="muted">adds the Bearer token</text></g>
+<g data-part="registry"><rect class="box" x="272" y="332" width="232" height="48" rx="4"/><text x="388" y="352" text-anchor="middle" font-weight="600">StateRegistry</text><text x="388" y="368" text-anchor="middle" class="mono muted">get::&lt;Cipher&gt;()</text></g>
+<g data-part="server"><rect class="box" x="540" y="188" width="160" height="120" rx="4"/><text x="620" y="228" text-anchor="middle" font-weight="600">Bitwarden server</text><text x="620" y="244" text-anchor="middle" class="mono muted">POST /ciphers</text><text x="620" y="260" text-anchor="middle" class="muted">stores the</text><text x="620" y="276" text-anchor="middle" class="muted">encrypted item</text></g>
+<g data-part="e-call"><path data-flow="" d="M220 68L272 68" fill="none"/><path d="M265 72L272 68L265 64" fill="none"/></g>
+<g data-part="e-enc"><path data-flow="" d="M444 92L444 116" fill="none"/><path d="M440 109L444 116L448 109" fill="none"/><path d="M448 99L444 92L440 99" fill="none"/></g>
+<g data-part="e-api"><path data-flow="" d="M328 92L328 188" fill="none"/><path d="M324 181L328 188L332 181" fill="none"/></g>
+<g data-part="e-mw"><path data-flow="" d="M388 236L388 260" fill="none"/><path d="M384 253L388 260L392 253" fill="none"/></g>
+<g data-part="e-token"><path data-flow="" d="M272 284L220 284" fill="none"/><path d="M227 280L220 284L227 288" fill="none"/><path d="M265 288L272 284L265 280" fill="none"/></g>
+<g data-part="e-http"><path data-flow="" d="M504 284L540 284" fill="none"/><path d="M533 288L540 284L533 280" fill="none"/><path d="M511 280L504 284L511 288" fill="none"/></g>
+<g data-part="e-store"><path data-flow="" d="M272 80L256 80L256 344L272 344" fill="none"/><path d="M265 348L272 344L265 340" fill="none"/></g>
+<g data-part="e-set"><path data-flow="" d="M272 368L220 368" fill="none"/><path d="M227 364L220 368L227 372" fill="none"/></g>
+<g data-part="e-state"><path data-flow="" d="M120 380L120 404" fill="none"/><path d="M116 397L120 404L124 397" fill="none"/></g>
+</svg>

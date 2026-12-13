@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 408">
+<g data-role="hidden"><rect x="8" y="8" width="232" height="392" rx="8" fill="none"/></g>
+<text x="20" y="28" class="muted">TypeScript</text>
+<g data-role="hidden"><rect x="252" y="8" width="460" height="392" rx="8" fill="none"/></g>
+<text x="264" y="28" class="muted">WebAssembly memory (Rust)</text>
+<g data-part="unlock"><rect class="box" x="20" y="44" width="208" height="48" rx="4"/><text x="124" y="64" text-anchor="middle" font-weight="600">DefaultUnlockService</text><text x="124" y="80" text-anchor="middle" class="muted">password, PIN or key</text></g>
+<g data-part="state" data-accent=""><rect class="box" x="20" y="132" width="208" height="48" rx="4"/><text x="124" y="152" text-anchor="middle" font-weight="600">USER_KEY state</text><text x="124" y="168" text-anchor="middle" class="muted">in memory, one per user</text></g>
+<g data-part="sdksvc"><rect class="box" x="20" y="220" width="208" height="48" rx="4"/><text x="124" y="240" text-anchor="middle" font-weight="600">DefaultSdkService</text><text x="124" y="256" text-anchor="middle" class="mono muted">userClient$(userId)</text></g>
+<g data-part="caller"><rect class="box" x="20" y="328" width="208" height="48" rx="4"/><text x="124" y="348" text-anchor="middle" font-weight="600">a feature service</text><text x="124" y="364" text-anchor="middle" class="mono muted">decrypt(cipher)</text></g>
+<g data-part="reg"><rect class="box" x="268" y="44" width="196" height="48" rx="4"/><text x="366" y="64" text-anchor="middle" font-weight="600">register client</text><text x="366" y="80" text-anchor="middle" class="muted">short-lived, used to unlock</text></g>
+<g data-part="regstore"><rect class="box" x="500" y="44" width="196" height="48" rx="4" stroke-dasharray="4 4"/><text x="598" y="64" text-anchor="middle" font-weight="600">its KeyStore</text><text x="598" y="80" text-anchor="middle" class="muted">filled, then thrown away</text></g>
+<g data-part="upgrade"><path d="M598 92L598 112" fill="none" stroke-dasharray="3 5"/><rect class="box" x="500" y="112" width="196" height="72" rx="4" stroke-dasharray="4 4"/><text x="598" y="136" text-anchor="middle" class="muted">if a V2 upgrade token is sent:</text><text x="598" y="152" text-anchor="middle" class="muted">the V1 user key unwraps</text><text x="598" y="168" text-anchor="middle" class="muted">the V2 user key, which fills User</text></g>
+<g data-part="bridge"><rect class="box" x="268" y="132" width="196" height="48" rx="4"/><text x="366" y="152" text-anchor="middle" font-weight="600">state bridge</text><text x="366" y="168" text-anchor="middle" class="muted">Rust calls TypeScript</text></g>
+<g data-part="client"><rect class="box" x="268" y="208" width="428" height="180" rx="4"/><text x="284" y="230" font-weight="600">the user's Client</text><text x="680" y="230" text-anchor="end" class="muted">rebuilt when the key changes</text></g>
+<g data-part="keystore" data-accent=""><rect class="box" x="284" y="244" width="212" height="128" rx="4"/><text x="390" y="272" text-anchor="middle" font-weight="600">KeyStore</text><text x="390" y="288" text-anchor="middle" class="mono">User</text><text x="390" y="304" text-anchor="middle" class="mono">UserPrivateKey</text><text x="390" y="320" text-anchor="middle" class="mono">UserSigningKey</text><text x="390" y="336" text-anchor="middle" class="mono">Organization(id)</text><text x="390" y="352" text-anchor="middle" class="mono">LocalUserData</text></g>
+<g data-part="ctx"><rect class="box" x="524" y="276" width="156" height="96" rx="4"/><text x="602" y="304" text-anchor="middle" font-weight="600">KeyStoreContext</text><text x="602" y="320" text-anchor="middle" class="mono">Local(id)</text><text x="602" y="336" text-anchor="middle" class="muted">temporary slots,</text><text x="602" y="352" text-anchor="middle" class="muted">wiped on drop</text></g>
+<g data-part="e-unlock"><path data-flow="" d="M228 68L268 68" fill="none"/><path d="M261 72L268 68L261 64" fill="none"/></g>
+<g data-part="e-fill"><path data-flow="" d="M464 68L500 68" fill="none"/><path d="M493 72L500 68L493 64" fill="none"/></g>
+<g data-part="e-copy"><path data-flow="" d="M366 92L366 132" fill="none"/><path d="M362 125L366 132L370 125" fill="none"/></g>
+<g data-part="e-set"><path data-flow="" d="M268 156L228 156" fill="none"/><path d="M235 152L228 156L235 160" fill="none"/><path d="M261 160L268 156L261 152" fill="none"/></g>
+<g data-part="e-watch"><path data-flow="" d="M124 180L124 220" fill="none"/><path d="M120 213L124 220L128 213" fill="none"/></g>
+<g data-part="e-build"><path data-flow="" d="M228 244L268 244" fill="none"/><path d="M261 248L268 244L261 240" fill="none"/></g>
+<g data-part="e-read"><path data-flow="" d="M440 180L440 244" fill="none"/><path d="M436 237L440 244L444 237" fill="none"/></g>
+<g data-part="e-call"><path data-flow="" d="M228 352L284 352" fill="none"/><path d="M277 356L284 352L277 348" fill="none"/></g>
+<g data-part="e-ctx"><path data-flow="" d="M496 324L524 324" fill="none"/><path d="M517 328L524 324L517 320" fill="none"/><path d="M503 320L496 324L503 328" fill="none"/></g>
+</svg>

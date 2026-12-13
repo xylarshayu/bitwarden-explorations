@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456">
+  <g data-role="hidden"><rect x="12" y="12" width="776" height="108" rx="8"/></g>
+  <text x="24" y="32" class="muted">Popup: exists only while it is open</text>
+  <g data-role="hidden"><rect x="12" y="200" width="456" height="100" rx="8"/></g>
+  <text x="24" y="220" class="muted">Background</text>
+  <g data-role="hidden"><rect x="244" y="348" width="412" height="100" rx="8"/></g>
+  <text x="256" y="368" class="muted">Browser storage: one copy, used by both</text>
+  <g data-part="screen"><rect class="box" x="28" y="44" width="200" height="60" rx="4"/><text x="40" y="66" font-weight="600">Vault list screen</text><text x="40" y="84" class="muted">VaultPopupItemsService</text></g>
+  <g data-part="fcs"><rect class="box" x="260" y="44" width="192" height="60" rx="4"/><text x="272" y="66" font-weight="600">ForegroundCipherService</text><text x="272" y="84" class="muted">the popup's CipherService</text></g>
+  <g data-part="item"><rect class="box" x="484" y="44" width="136" height="60" rx="4"/><text x="496" y="66" font-weight="600">Item screens</text><text x="496" y="84" class="muted">view, edit, copy</text></g>
+  <g data-part="p-sdk"><rect class="box" x="652" y="44" width="120" height="60" rx="4"/><path d="M648 66h4M772 66h4"/><path d="M648 74h4M772 74h4"/><path d="M648 82h4M772 82h4"/><text x="664" y="66" font-weight="600">Popup SDK</text><text x="664" y="84" class="muted">its own WASM</text></g>
+  <g data-part="announcer"><rect class="box" x="28" y="228" width="200" height="60" rx="4"/><text x="40" y="250" font-weight="600">ListViewsAnnouncerService</text><text x="40" y="268" class="muted">says: the list changed</text></g>
+  <g data-part="bg"><rect class="box" x="260" y="228" width="192" height="60" rx="4"/><text x="272" y="250" font-weight="600">CipherService + its SDK</text><text x="272" y="268" class="muted">holds decrypted list views</text></g>
+  <g data-part="local"><path class="box" d="M260 383a90 7 0 0 1 180 0v48a90 7 0 0 1 -180 0z"/><path d="M260 383a90 7 0 0 0 180 0"/><text x="272" y="410" font-weight="600" class="mono">chrome.storage.local</text><text x="272" y="428" class="muted">encrypted items</text></g>
+  <g data-part="session"><path class="box" d="M456 383a92 7 0 0 1 184 0v48a92 7 0 0 1 -184 0z"/><path d="M456 383a92 7 0 0 0 184 0"/><text x="468" y="410" font-weight="600" class="mono">chrome.storage.session</text><text x="468" y="428" class="muted">user key</text></g>
+  <g data-part="server"><rect class="box" x="664" y="228" width="108" height="60" rx="4"/><text x="676" y="250" font-weight="600">Server</text><text x="676" y="268" class="muted">Bitwarden API</text><circle cx="752" cy="240" r="2"/><circle cx="760" cy="240" r="2"/></g>
+  <g data-part="e-screen"><path data-flow d="M228 74L260 74"/><path d="M253 78L260 74L253 70"/></g>
+  <g data-part="e-ask"><path data-flow d="M332 104L332 228"/><path d="M328 221L332 228L336 221"/><text x="324" y="188" text-anchor="end" class="muted mono">getCipherListViews</text></g>
+  <g data-part="e-reply"><path data-flow d="M396 228L396 104"/><path d="M400 111L396 104L392 111"/><text x="404" y="168" text-anchor="start" class="muted">decrypted list views</text></g>
+  <g data-part="e-announce"><path data-flow d="M128 228L128 144L292 144L292 104"/><path d="M296 111L292 104L288 111"/><text x="136" y="162" text-anchor="start" class="muted mono">cipherListViewsChanged</text></g>
+  <g data-part="e-notify"><path data-flow d="M260 258L228 258"/><path d="M235 254L228 258L235 262"/></g>
+  <g data-part="e-decrypt"><path data-flow d="M620 74L652 74"/><path d="M645 78L652 74L645 70"/></g>
+  <g data-part="e-popup-storage"><path data-flow d="M560 348L560 104"/><path d="M564 111L560 104L556 111"/><path d="M556 341L560 348L564 341"/><text x="568" y="328" text-anchor="start" class="muted">reads, writes</text></g>
+  <g data-part="e-bg-storage"><path data-flow d="M356 348L356 288"/><path d="M360 295L356 288L352 295"/><path d="M352 341L356 348L360 341"/><text x="364" y="328" text-anchor="start" class="muted">reads, writes</text></g>
+  <g data-part="e-put"><path data-flow d="M712 104L712 228"/><path d="M708 221L712 228L716 221"/><text x="720" y="172" text-anchor="start" class="muted">HTTPS</text></g>
+  <g data-part="e-sync"><path data-flow d="M664 258L452 258"/><path d="M459 254L452 258L459 262"/><path d="M657 262L664 258L657 254"/><text x="612" y="250" text-anchor="middle" class="muted">sync, push</text></g>
+</svg>

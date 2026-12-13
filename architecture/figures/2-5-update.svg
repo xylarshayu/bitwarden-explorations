@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 352">
+  <g data-role="hidden"><rect x="16" y="16" width="232" height="320" rx="8"/></g>
+  <text x="28" y="36" class="muted">Popup</text>
+  <g data-part="svc"><rect class="box" x="28" y="44" width="208" height="64" rx="4"/><text x="40" y="66" font-weight="600">A service</text><text x="40" y="84" class="muted">calls update() with a function</text></g>
+  <g data-part="pstate"><rect class="box" x="28" y="146" width="208" height="84" rx="4"/><text x="40" y="168" font-weight="600">State object for the key</text><text x="40" y="186" class="muted">update(): read, change, save</text><text x="40" y="202" class="muted">state$: the value over time</text></g>
+  <g data-part="psub"><rect class="box" x="28" y="268" width="208" height="56" rx="4"/><text x="40" y="290" font-weight="600">The popup's screens</text><text x="40" y="308" class="muted">subscribed to state$</text></g>
+  <g data-part="e-call"><path data-flow d="M132 108L132 146"/><path d="M128 139L132 146L136 139"/></g>
+  <g data-part="e-emit-p"><path data-flow d="M132 230L132 268"/><path d="M128 261L132 268L136 261"/></g>
+  <g data-part="store"><path class="box" d="M296 137a104 7 0 0 1 208 0v102a104 7 0 0 1 -208 0z"/><path d="M296 137a104 7 0 0 0 208 0"/><text x="308" y="164" font-weight="600" class="mono">chrome.storage.local</text><text x="308" y="182" class="muted">kept by the browser,</text><text x="308" y="198" class="muted">one copy for every</text><text x="308" y="214" class="muted">extension context</text></g>
+  <g data-part="e-rw"><path data-flow d="M236 168L296 168"/><path d="M289 172L296 168L289 164"/><path d="M243 164L236 168L243 172"/><text x="266" y="132" text-anchor="middle" class="muted">get,</text><text x="266" y="148" text-anchor="middle" class="muted">save</text></g>
+  <g data-part="e-ev-p"><path data-flow d="M296 212L236 212" stroke-dasharray="3 5"/><path d="M243 208L236 212L243 216"/></g>
+  <g data-role="hidden"><rect x="552" y="16" width="232" height="320" rx="8"/></g>
+  <text x="564" y="36" class="muted">Background</text>
+  <g data-part="bsub"><rect class="box" x="564" y="44" width="208" height="64" rx="4"/><text x="576" y="66" font-weight="600">Background services</text><text x="576" y="84" class="muted">subscribed to state$</text></g>
+  <g data-part="bstate"><rect class="box" x="564" y="146" width="208" height="84" rx="4"/><text x="576" y="168" font-weight="600">State object, same key</text><text x="576" y="186" class="muted">its own object,</text><text x="576" y="202" class="muted">same storage key</text></g>
+  <g data-part="e-get-b"><path data-flow d="M564 168L504 168"/><path d="M511 164L504 168L511 172"/><path d="M557 172L564 168L557 164"/><text x="534" y="150" text-anchor="middle" class="muted">get</text></g>
+  <g data-part="e-ev-b"><path data-flow d="M504 212L564 212" stroke-dasharray="3 5"/><path d="M557 216L564 212L557 208"/></g>
+  <g data-part="e-emit-b"><path data-flow d="M668 146L668 108"/><path d="M672 115L668 108L664 115"/></g>
+  <text x="400" y="286" text-anchor="middle" class="muted">Dashed: the browser's onChanged event.</text>
+  <text x="400" y="304" text-anchor="middle" class="muted">The wrapper passes on the key, not the value.</text>
+</svg>

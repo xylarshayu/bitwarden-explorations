@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372">
+  <g data-part="may-import"><path d="M48 28L48 344"/><path d="M44 337L48 344L52 337"/></g>
+  <text x="60" y="180" class="muted">may import</text>
+  <text x="60" y="196" class="muted">what is below</text>
+  <g data-part="license"><rect class="box" x="150" y="16" width="634" height="44" rx="4"/><text x="162" y="38" font-weight="600" class="mono">bitwarden_license/bit-*</text><text x="162" y="56" class="muted">the commercial builds: wrap each app and add licensed features</text></g>
+  <g data-part="app-web"><rect class="box" x="150" y="72" width="151" height="44" rx="4"/><text x="162" y="94" font-weight="600" class="mono">apps/web</text><text x="162" y="112" class="muted">Angular</text></g>
+  <g data-part="app-browser"><rect class="box" x="311" y="72" width="151" height="44" rx="4"/><text x="323" y="94" font-weight="600" class="mono">apps/browser</text><text x="323" y="112" class="muted">popup is Angular</text></g>
+  <g data-part="app-desktop"><rect class="box" x="472" y="72" width="151" height="44" rx="4"/><text x="484" y="94" font-weight="600" class="mono">apps/desktop</text><text x="484" y="112" class="muted">renderer is Angular</text></g>
+  <g data-part="app-cli"><rect class="box" x="633" y="72" width="151" height="44" rx="4"/><text x="645" y="94" font-weight="600" class="mono">apps/cli</text><text x="645" y="112" class="muted">no Angular</text></g>
+  <g data-part="feature"><rect class="box" x="150" y="128" width="634" height="60" rx="4"/><text x="162" y="150" font-weight="600">Feature and UI libs</text><text x="162" y="168" class="muted">vault, auth, key-management, tools, importer, billing, admin-console ...</text><text x="162" y="184" class="muted">angular (shared Angular services and wiring), components (the design system)</text></g>
+  <g data-part="common"><rect class="box" x="150" y="200" width="634" height="44" rx="4"/><text x="162" y="222" font-weight="600" class="mono">libs/common</text><text x="162" y="240" class="muted">shared services, models and API calls for every client, one folder per team; no Angular</text></g>
+  <g data-part="platform"><rect class="box" x="150" y="256" width="634" height="44" rx="4"/><text x="162" y="278" font-weight="600">Small base libs</text><text x="162" y="296" class="muted">state, storage-core, logging, messaging, scheduling, serialization, guid, client-type (Platform); user-core (Auth)</text></g>
+  <g data-part="sdk" data-accent><rect class="box" x="150" y="312" width="400" height="44" rx="4"/><text x="162" y="334" font-weight="600" class="mono">@bitwarden/sdk-internal</text><text x="162" y="352" class="muted">Rust compiled to WebAssembly, installed from npm</text></g>
+  <g data-part="napi" data-accent><rect class="box" x="560" y="312" width="224" height="44" rx="4"/><text x="572" y="334" font-weight="600" class="mono">@bitwarden/desktop-napi</text><text x="572" y="352" class="muted">local Rust, desktop only</text></g>
+</svg>

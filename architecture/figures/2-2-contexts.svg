@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
+  <g data-role="hidden"><rect x="16" y="16" width="200" height="332" rx="8"/></g>
+  <text x="28" y="36" class="muted">A web page</text>
+  <g data-part="page"><rect class="box" x="28" y="44" width="176" height="64" rx="4"/><text x="40" y="66" font-weight="600">The site's own script</text><text x="40" y="84" class="muted">the page's main world</text></g>
+  <g data-part="content"><rect class="box" x="28" y="140" width="176" height="76" rx="4"/><text x="40" y="162" font-weight="600">Content scripts</text><text x="40" y="180" class="muted">isolated world,</text><text x="40" y="196" class="muted">one set per frame</text></g>
+  <g data-part="iframes"><rect class="box" x="28" y="248" width="176" height="84" rx="4"/><text x="40" y="270" font-weight="600">Extension iframes</text><text x="40" y="288" class="muted">inline menu, save bar,</text><text x="40" y="304" class="muted">in a closed shadow root</text></g>
+  <g data-part="e-page"><path data-flow d="M116 108L116 140"/><path d="M112 133L116 140L120 133"/><path d="M120 115L116 108L112 115"/><text x="124" y="129" text-anchor="start" class="muted">postMessage</text></g>
+  <g data-part="e-create"><path data-flow d="M116 216L116 248"/><path d="M112 241L116 248L120 241"/><text x="124" y="237" text-anchor="start" class="muted">creates</text></g>
+  <g data-role="hidden"><rect x="318" y="16" width="466" height="196" rx="8"/></g>
+  <text x="330" y="36" class="muted">The extension</text>
+  <g data-part="background"><rect class="box" x="330" y="44" width="190" height="152" rx="4"/><text x="342" y="66" font-weight="600">Background</text><text x="342" y="84" class="muted">Chromium: service worker,</text><text x="342" y="100" class="muted">stopped when idle</text><text x="342" y="116" class="muted">Firefox, Safari: a page</text><text x="342" y="132" class="muted">that stays loaded</text><text x="342" y="148" class="muted">owns sync, push, lock timer</text></g>
+  <g data-part="popup"><rect class="box" x="612" y="44" width="160" height="92" rx="4"/><path d="M612 58h160"/><circle cx="621" cy="51" r="1.5"/><circle cx="629" cy="51" r="1.5"/><circle cx="637" cy="51" r="1.5"/><text x="624" y="78" font-weight="600">Popup</text><text x="624" y="96" class="muted">sidebar, popout too</text><text x="624" y="112" class="muted">Angular, while open</text><text x="624" y="128" class="muted">own services and SDK</text></g>
+  <g data-part="e-content"><path data-flow d="M204 170L330 170"/><path d="M323 174L330 170L323 166"/><path d="M211 166L204 170L211 174"/><text x="267" y="144" text-anchor="middle" class="muted">injected scripts,</text><text x="267" y="160" text-anchor="middle" class="muted">messages, ports</text></g>
+  <g data-part="e-iframes"><path data-flow d="M204 290L268 290L268 186L330 186"/><path d="M323 190L330 186L323 182"/><path d="M211 286L204 290L211 294"/><text x="276" y="246" text-anchor="start" class="muted">ports, messages</text></g>
+  <g data-part="e-popup"><path data-flow d="M520 88L612 88"/><path d="M605 92L612 88L605 84"/><path d="M527 84L520 88L527 92"/><text x="566" y="62" text-anchor="middle" class="muted">messages,</text><text x="566" y="78" text-anchor="middle" class="muted">ports</text></g>
+  <g data-role="hidden"><rect x="318" y="236" width="466" height="128" rx="8"/></g>
+  <text x="642" y="256" class="muted">Kept by the browser</text>
+  <g data-part="local"><path class="box" d="M330 275a70 7 0 0 1 140 0v70a70 7 0 0 1 -140 0z"/><path d="M330 275a70 7 0 0 0 140 0"/><text x="342" y="302" font-weight="600" class="mono">storage.local</text><text x="342" y="320" class="muted">disk:</text><text x="342" y="336" class="muted">encrypted items</text></g>
+  <g data-part="session"><path class="box" d="M486 275a70 7 0 0 1 140 0v70a70 7 0 0 1 -140 0z"/><path d="M486 275a70 7 0 0 0 140 0"/><text x="498" y="302" font-weight="600" class="mono">storage.session</text><text x="498" y="320" class="muted">memory: user key</text></g>
+  <g data-part="alarms"><rect class="box" x="642" y="276" width="130" height="76" rx="4"/><text x="654" y="298" font-weight="600" class="mono">alarms</text><text x="654" y="316" class="muted">timers that wake</text><text x="654" y="332" class="muted">the service worker</text></g>
+  <g data-part="e-bg-store"><path data-flow d="M430 196L430 236"/><path d="M426 229L430 236L434 229"/><path d="M434 203L430 196L426 203"/></g>
+  <g data-part="e-popup-store"><path data-flow d="M692 136L692 236"/><path d="M688 229L692 236L696 229"/><path d="M696 143L692 136L688 143"/><text x="684" y="190" text-anchor="end" class="muted">reads, writes</text></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <g><rect class="box" x="16" y="14" width="22" height="12" rx="2"/><rect class="solid" x="196" y="14" width="22" height="12" rx="2"/></g>
+  <text x="46" y="25" class="muted">plain TypeScript</text>
+  <text x="226" y="25" class="muted">TypeScript in files that import Angular</text>
+  <text x="506" y="25" class="muted">Rust</text>
+  <g data-role="hidden"><rect x="560" y="14" width="22" height="12" rx="2"/></g>
+  <text x="590" y="25" class="muted">Rust, generated</text>
+  <text x="16" y="52" font-weight="600">clients repository</text>
+  <g data-part="libs-common"><text x="16" y="78" class="mono">libs/common</text><text x="196" y="78" text-anchor="end" class="muted">77k</text><rect class="box" x="208" y="66" width="139" height="16" rx="2"/><text x="357" y="78" class="muted">no Angular at all</text></g>
+  <g data-part="libs-other"><text x="16" y="108">the other 43 lib folders</text><text x="196" y="108" text-anchor="end" class="muted">196k</text><rect class="box" x="208" y="96" width="191" height="16" rx="2"/><rect class="solid" x="399" y="96" width="161" height="16" rx="2"/></g>
+  <g data-part="web"><text x="16" y="138" class="mono">apps/web</text><text x="196" y="138" text-anchor="end" class="muted">73k</text><rect class="box" x="208" y="126" width="13" height="16" rx="2"/><rect class="solid" x="221" y="126" width="118" height="16" rx="2"/></g>
+  <g data-part="browser"><text x="16" y="168" class="mono">apps/browser</text><text x="196" y="168" text-anchor="end" class="muted">91k</text><rect class="box" x="208" y="156" width="123" height="16" rx="2"/><rect class="solid" x="331" y="156" width="41" height="16" rx="2"/><text x="382" y="168" class="muted">161 of its 165 Angular files are in popup/ folders</text></g>
+  <g data-part="desktop"><text x="16" y="198" class="mono">apps/desktop</text><text x="196" y="198" text-anchor="end" class="muted">24k</text><rect class="box" x="208" y="186" width="23" height="16" rx="2"/><rect class="solid" x="231" y="186" width="20" height="16" rx="2"/></g>
+  <g data-part="cli"><text x="16" y="228" class="mono">apps/cli</text><text x="196" y="228" text-anchor="end" class="muted">12k</text><rect class="box" x="208" y="216" width="22" height="16" rx="2"/><text x="240" y="228" class="muted">no Angular at all</text></g>
+  <g data-part="license"><text x="16" y="258" class="mono">bitwarden_license</text><text x="196" y="258" text-anchor="end" class="muted">76k</text><rect class="box" x="208" y="246" width="59" height="16" rx="2"/><rect class="solid" x="267" y="246" width="79" height="16" rx="2"/></g>
+  <g data-part="native" data-accent><rect class="box" x="476" y="14" width="22" height="12" rx="2"/><text x="16" y="288" class="mono">desktop_native</text><text x="196" y="288" text-anchor="end" class="muted">37k</text><rect class="box" x="208" y="276" width="67" height="16" rx="2"/><text x="285" y="288" class="muted">the only Rust in this repository</text></g>
+  <text x="16" y="320" font-weight="600">sdk-internal repository (arrives as an npm package of WebAssembly)</text>
+  <g data-part="sdk" data-accent><text x="16" y="346">all crates</text><text x="196" y="346" text-anchor="end" class="muted">327k</text><rect class="box" x="208" y="334" width="467" height="16" rx="2"/></g>
+  <g data-part="sdk-generated" data-role="hidden"><rect x="675" y="334" width="121" height="16" rx="2"/></g>
+  <text x="208" y="368" class="muted">the rest: 259k</text>
+  <text x="796" y="368" text-anchor="end" class="muted">generated API clients: 67k</text>
+  <text x="16" y="398" class="muted">TypeScript: tests left out. Rust: every .rs file, tests included. A file importing @angular/ counts as Angular.</text>
+</svg>

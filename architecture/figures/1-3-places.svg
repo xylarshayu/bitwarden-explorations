@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 452">
+  <text x="16" y="28" font-weight="600">Device A: browser extension</text>
+  <text x="294" y="28" font-weight="600">Bitwarden server</text>
+  <text x="578" y="28" font-weight="600">Device B: desktop app</text>
+  <g data-role="guide"><rect x="6" y="44" width="220" height="396" rx="6"/><rect x="282" y="44" width="228" height="396" rx="6"/><rect x="566" y="44" width="148" height="396" rx="6"/></g>
+  <g data-part="e-store-pop"><path data-flow="" d="M28 112L16 112L16 384L28 384"/><path d="M21 388L28 384L21 380"/></g>
+  <g data-part="popup"><rect class="box" x="28" y="60" width="182" height="92" rx="4"/><path d="M28 74h182"/><circle cx="37" cy="67" r="1.5"/><circle cx="45" cy="67" r="1.5"/><circle cx="53" cy="67" r="1.5"/><text x="40" y="94" font-weight="600">popup</text><text x="40" y="110" class="muted">the page you see</text></g>
+  <g data-part="popup-sdk"><rect class="box" x="114" y="120" width="84" height="24" rx="12"/><circle cx="130" cy="132" r="3"/><path d="M130 126v2M130 136v2M124 132h2M134 132h2M125.8 127.8l1.4 1.4M132.8 134.8l1.4 1.4M125.8 136.2l1.4 -1.4M132.8 129.2l1.4 -1.4"/><text x="144" y="136" font-weight="600">SDK</text></g>
+  <g data-part="background"><rect class="box" x="28" y="196" width="182" height="92" rx="4"/><text x="40" y="218" font-weight="600">background</text><text x="40" y="234" class="muted">service worker</text></g>
+  <g data-part="bg-sdk"><rect class="box" x="114" y="256" width="84" height="24" rx="12"/><circle cx="130" cy="268" r="3"/><path d="M130 262v2M130 272v2M124 268h2M134 268h2M125.8 263.8l1.4 1.4M132.8 270.8l1.4 1.4M125.8 272.2l1.4 -1.4M132.8 265.2l1.4 -1.4"/><text x="144" y="272" font-weight="600">SDK</text></g>
+  <g data-part="storage"><path class="box" d="M28 339a91 7 0 0 1 182 0v78a91 7 0 0 1 -182 0z"/><path d="M28 339a91 7 0 0 0 182 0"/><text x="40" y="372" font-weight="600">chrome.storage</text><text x="40" y="388" class="muted">local: the vault, locked</text><text x="40" y="404" class="muted">session: the user key</text></g>
+  <g data-part="e-msg"><path data-flow="" d="M64 152L64 196"/><path d="M60 189L64 196L68 189"/><path d="M68 159L64 152L60 159"/><text x="76" y="178" text-anchor="start" class="muted">messages</text></g>
+  <g data-part="e-store-bg"><path data-flow="" d="M119 288L119 332"/><path d="M115 325L119 332L123 325"/></g>
+  <g data-part="identity"><rect class="box" x="294" y="60" width="204" height="48" rx="4"/><text x="306" y="80" font-weight="600">Identity</text><text x="306" y="96" class="muted">login and tokens</text></g>
+  <g data-part="api"><rect class="box" x="294" y="140" width="204" height="56" rx="4"/><text x="306" y="164" font-weight="600">Api</text><text x="306" y="180" class="muted">every other request</text></g>
+  <g data-part="db"><path class="box" d="M410 239a44 7 0 0 1 88 0v66a44 7 0 0 1 -88 0z"/><path d="M410 239a44 7 0 0 0 88 0"/><text x="454" y="282" text-anchor="middle" font-weight="600">database</text></g>
+  <g data-part="notifications"><rect class="box" x="294" y="344" width="204" height="56" rx="4"/><path d="M305 367q1.5 -1.5 1.5 -5a3.5 3.5 0 0 1 7 0q0 3.5 1.5 5z"/><path d="M308.5 369.5h3"/><text x="326" y="368" font-weight="600">Notifications</text><text x="326" y="384" class="muted">holds connections open</text></g>
+  <g data-part="e-adb"><path data-flow="" d="M454 196L454 232"/><path d="M450 225L454 232L458 225"/></g>
+  <g data-part="e-queue"><path data-flow="" d="M340 196L340 344"/><path d="M336 337L340 344L344 337"/><text x="352" y="274" text-anchor="start" class="muted">queue</text></g>
+  <g data-part="e-login"><path data-flow="" d="M210 84L294 84"/><path d="M287 88L294 84L287 80"/><text x="254" y="76" text-anchor="middle" class="muted">log in</text></g>
+  <g data-part="e-put"><path data-flow="" d="M210 128L246 128L246 160L294 160"/><path d="M287 164L294 160L287 156"/><text x="264" y="152" text-anchor="middle" class="muted">save</text></g>
+  <g data-part="e-sync"><path data-flow="" d="M210 232L262 232L262 184L294 184"/><path d="M287 188L294 184L287 180"/><text x="238" y="224" text-anchor="middle" class="muted">sync</text></g>
+  <g data-part="renderer"><rect class="box" x="578" y="120" width="124" height="132" rx="4"/><path d="M578 134h124"/><circle cx="587" cy="127" r="1.5"/><circle cx="595" cy="127" r="1.5"/><circle cx="603" cy="127" r="1.5"/><text x="590" y="154" font-weight="600">renderer</text><text x="590" y="170" class="muted">Electron page</text></g>
+  <g data-part="b-sdk"><rect class="box" x="598" y="216" width="84" height="24" rx="12"/><circle cx="614" cy="228" r="3"/><path d="M614 222v2M614 232v2M608 228h2M618 228h2M609.8 223.8l1.4 1.4M616.8 230.8l1.4 1.4M609.8 232.2l1.4 -1.4M616.8 225.2l1.4 -1.4"/><text x="628" y="232" font-weight="600">SDK</text></g>
+  <g data-part="disk"><path class="box" d="M578 307a62 7 0 0 1 124 0v62a62 7 0 0 1 -124 0z"/><path d="M578 307a62 7 0 0 0 124 0"/><text x="640" y="340" text-anchor="middle" font-weight="600">disk</text><text x="640" y="356" text-anchor="middle" class="muted">the vault, locked</text></g>
+  <g data-part="e-store-b"><path data-flow="" d="M640 252L640 300"/><path d="M636 293L640 300L644 293"/></g>
+  <text x="640" y="400" text-anchor="middle" class="muted">written by the main</text>
+  <text x="640" y="416" text-anchor="middle" class="muted">process, over IPC</text>
+  <g data-part="e-push"><path data-flow="" d="M498 372L546 372L546 224L578 224"/><path d="M571 228L578 224L571 220"/><text x="524" y="364" text-anchor="middle" class="muted">push</text></g>
+  <g data-part="e-fetch"><path data-flow="" d="M578 168L498 168"/><path d="M505 164L498 168L505 172"/><text x="538" y="160" text-anchor="middle" class="muted">fetch</text></g>
+</svg>

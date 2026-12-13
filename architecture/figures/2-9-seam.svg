@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 412">
+  <g data-role="hidden"><rect x="16" y="16" width="264" height="368" rx="8"/></g>
+  <text x="28" y="36" class="muted">TypeScript</text>
+  <g data-part="svc"><rect class="box" x="28" y="44" width="240" height="70" rx="4"/><text x="40" y="66" font-weight="600">Feature services</text><text x="40" y="84" class="muted">vault, Sends, unlock, generators</text></g>
+  <g data-part="sdks"><rect class="box" x="28" y="128" width="240" height="70" rx="4"/><text x="40" y="150" font-weight="600">SdkService</text><text x="40" y="168" class="muted">builds SDK clients, hands them out</text></g>
+  <g data-part="state"><rect class="box" x="28" y="212" width="240" height="70" rx="4"/><text x="40" y="234" font-weight="600">State</text><text x="40" y="252" class="muted">the saved vault, keys and settings</text></g>
+  <g data-part="api"><rect class="box" x="28" y="296" width="240" height="70" rx="4"/><text x="40" y="318" font-weight="600">ApiService</text><text x="40" y="336" class="muted">login, sync, token refresh</text></g>
+  <g data-part="wasm" data-role="hidden"><rect x="340" y="16" width="300" height="368" rx="8"/></g>
+  <text x="352" y="36" class="muted">SDK: Rust compiled to WebAssembly</text>
+  <g data-part="global"><rect class="box" x="356" y="44" width="268" height="70" rx="4"/><text x="368" y="66" font-weight="600">Global client</text><text x="368" y="84" class="muted">no user, no keys: generators, TOTP</text></g>
+  <g data-part="user" data-accent><rect class="box" x="356" y="128" width="268" height="112" rx="4"/><text x="368" y="150" font-weight="600">User client, one current per account</text><text x="368" y="168" class="muted">encrypts and decrypts the vault,</text><text x="368" y="184" class="muted">sends item changes to the server,</text><text x="368" y="200" class="muted">unlock and key rotation</text></g>
+  <g data-part="pure"><rect class="box" x="356" y="296" width="268" height="70" rx="4"/><text x="368" y="318" font-weight="600" class="mono">PureCrypto</text><text x="368" y="336" class="muted">plain functions: encrypt, decrypt</text></g>
+  <g data-part="server"><rect class="box" x="680" y="128" width="104" height="112" rx="4"/><text x="692" y="150" font-weight="600">Bitwarden</text><text x="692" y="168" class="muted">server</text></g>
+  <g data-part="e-global"><path data-flow d="M268 62L356 62"/><path d="M349 66L356 62L349 58"/></g>
+  <g data-part="e-call"><path data-flow d="M268 96L310 96L310 150L356 150"/><path d="M349 154L356 150L349 146"/></g>
+  <g data-part="e-build"><path data-flow d="M268 176L356 176"/><path d="M349 180L356 176L349 172"/></g>
+  <g data-part="e-state"><path data-flow d="M356 220L322 220L322 247L268 247"/><path d="M275 243L268 247L275 251"/></g>
+  <g data-part="e-token"><path data-flow d="M400 240L400 268L300 268L300 331L268 331"/><path d="M275 327L268 331L275 335"/></g>
+  <g data-part="e-http-global"><path data-flow d="M624 72L732 72L732 128"/><path d="M728 121L732 128L736 121"/><text x="686" y="58" text-anchor="middle" class="muted">HTTPS, no login</text></g>
+  <g data-part="e-http-sdk"><path data-flow d="M624 184L680 184"/><path d="M673 188L680 184L673 180"/><text x="652" y="168" text-anchor="middle" class="muted">HTTPS</text></g>
+  <g data-part="e-http-ts"><path data-flow d="M148 366L148 398L732 398L732 240"/><path d="M736 247L732 240L728 247"/><text x="690" y="390" text-anchor="end" class="muted">HTTPS</text></g>
+</svg>

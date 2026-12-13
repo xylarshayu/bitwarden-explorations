@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260">
+  <g data-role="hidden"><rect x="16" y="16" width="252" height="228" rx="8"/></g>
+  <text x="28" y="36" class="muted">Renderer</text>
+  <g data-part="rlog"><rect class="box" x="28" y="44" width="228" height="62" rx="4"/><text x="40" y="66" font-weight="600" class="mono">ElectronLogRendererService</text><text x="40" y="84" class="muted">recorder, console, then main</text></g>
+  <g data-part="rsdk"><rect class="box" x="28" y="150" width="228" height="62" rx="4"/><text x="40" y="172" font-weight="600">SDK in the renderer</text><text x="40" y="190" class="muted">forwards its events to main</text></g>
+  <g data-role="hidden"><rect x="344" y="16" width="440" height="228" rx="8"/></g>
+  <text x="356" y="36" class="muted">Main process</text>
+  <g data-part="mlog"><rect class="box" x="356" y="44" width="196" height="62" rx="4"/><text x="368" y="66" font-weight="600" class="mono">ElectronLogMainService</text><text x="368" y="84" class="muted">writes with electron-log</text></g>
+  <g data-part="file"><path class="box" d="M572 44h184l12 12v50h-196z"/><path d="M756 44v12h12"/><text x="584" y="66" font-weight="600" class="mono">app.log</text><text x="584" y="84" class="muted">in the app's user data folder</text></g>
+  <g data-part="mbuf" data-accent><rect class="box" x="356" y="150" width="196" height="62" rx="4"/><text x="368" y="172" font-weight="600">Flight Recorder buffer</text><text x="368" y="190" class="muted">collects for the whole app</text></g>
+  <g data-part="napi"><rect class="box" x="572" y="150" width="196" height="62" rx="4"/><text x="584" y="172" font-weight="600">Native Rust module</text><text x="584" y="190" class="muted">lines prefixed [NAPI]</text></g>
+  <g data-part="e-ipclog"><path data-flow d="M256 75L356 75"/><path d="M349 79L356 75L349 71"/><text x="306" y="63" text-anchor="middle" class="muted mono">ipc.log</text></g>
+  <g data-part="e-file"><path data-flow d="M552 75L572 75"/><path d="M565 79L572 75L565 71"/></g>
+  <g data-part="e-rtee"><path data-flow d="M142 106L142 150"/><path d="M138 143L142 150L146 143"/></g>
+  <g data-part="e-batch"><path data-flow d="M256 181L356 181"/><path d="M349 185L356 181L349 177"/><text x="306" y="169" text-anchor="middle" class="muted">batches</text></g>
+  <g data-part="e-mtee"><path data-flow d="M410 106L410 150"/><path d="M406 143L410 150L414 143"/></g>
+  <g data-part="e-napi"><path data-flow d="M670 150L670 128L500 128L500 106"/><path d="M504 113L500 106L496 113"/></g>
+</svg>

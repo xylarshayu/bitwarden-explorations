@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 432">
+  <g data-role="hidden"><rect x="12" y="12" width="400" height="408" rx="8"/></g>
+  <text x="24" y="32" class="muted">Browser</text>
+  <g data-role="hidden"><rect x="20" y="136" width="384" height="276" rx="8"/></g>
+  <text x="264" y="156" class="muted">Browser extension</text>
+  <g data-role="hidden"><rect x="624" y="12" width="164" height="320" rx="8"/></g>
+  <text x="636" y="32" class="muted">Desktop app</text>
+  <g data-part="web"><rect class="box" x="32" y="48" width="136" height="68" rx="4"/><path d="M32 62h136"/><circle cx="41" cy="55" r="1.5"/><circle cx="49" cy="55" r="1.5"/><circle cx="57" cy="55" r="1.5"/><text x="44" y="82" font-weight="600">Web vault tab</text><text x="44" y="100" class="muted">Web</text></g>
+  <g data-part="content"><rect class="box" x="32" y="168" width="136" height="48" rx="4"/><text x="44" y="190" font-weight="600">Content script</text><text x="44" y="208" class="muted">relay only</text></g>
+  <g data-part="popup"><rect class="box" x="32" y="292" width="136" height="68" rx="4"/><path d="M32 306h136"/><circle cx="41" cy="299" r="1.5"/><circle cx="49" cy="299" r="1.5"/><circle cx="57" cy="299" r="1.5"/><text x="44" y="326" font-weight="600">Popup</text><text x="44" y="344" class="muted">BrowserForeground</text></g>
+  <g data-part="background"><rect class="box" x="264" y="168" width="136" height="192" rx="4"/><text x="276" y="220" font-weight="600">Background</text><text x="276" y="238" class="muted">BrowserBackground</text><text x="276" y="270" class="muted">hub of the extension:</text><text x="276" y="286" class="muted">tabs, popups and the</text><text x="276" y="302" class="muted">desktop link all end</text><text x="276" y="318" class="muted">here</text></g>
+  <g data-part="proxy"><rect class="box" x="456" y="236" width="128" height="64" rx="4"/><rect class="box" x="452" y="232" width="128" height="64" rx="4"/><text x="464" y="254" font-weight="600" class="mono">desktop_proxy</text><text x="464" y="272" class="muted">one per client</text></g>
+  <g data-part="main"><rect class="box" x="636" y="216" width="140" height="100" rx="4"/><text x="648" y="238" font-weight="600">Main process</text><text x="648" y="256" class="muted">DesktopMain</text><text x="648" y="288" class="muted">listens and relays</text></g>
+  <g data-part="renderer"><rect class="box" x="636" y="48" width="140" height="84" rx="4"/><path d="M636 62h140"/><circle cx="645" cy="55" r="1.5"/><circle cx="653" cy="55" r="1.5"/><circle cx="661" cy="55" r="1.5"/><text x="648" y="82" font-weight="600">Renderer</text><text x="648" y="100" class="muted">DesktopRenderer</text><text x="648" y="116" class="muted">answers requests</text></g>
+  <g data-part="cli"><rect class="box" x="452" y="352" width="128" height="68" rx="4"/><path d="M452 366h128"/><path d="M460 356l4 3l-4 3M467 362h6"/><text x="464" y="386" font-weight="600">CLI</text><text x="464" y="404" class="muted">Cli</text></g>
+  <g data-part="e-web"><path data-flow d="M100 116L100 168"/><path d="M96 161L100 168L104 161"/><rect class="box" style="stroke:none" x="104" y="136" width="77" height="16"/><text x="108" y="148" text-anchor="start" class="muted">postMessage</text></g>
+  <g data-part="e-content"><path data-flow d="M168 192L264 192"/><path d="M257 196L264 192L257 188"/><text x="216" y="184" text-anchor="middle" class="muted">sendMessage</text></g>
+  <g data-part="e-popup"><path data-flow d="M168 326L264 326"/><path d="M257 330L264 326L257 322"/><text x="216" y="318" text-anchor="middle" class="muted">port</text></g>
+  <g data-part="e-native"><path data-flow d="M400 264L452 264"/><path d="M445 268L452 264L445 260"/><text x="428" y="256" text-anchor="middle" class="muted">stdio</text></g>
+  <g data-part="e-socket"><path data-flow d="M584 264L636 264"/><path d="M629 268L636 264L629 260"/><text x="610" y="256" text-anchor="middle" class="muted">socket</text></g>
+  <g data-part="e-renderer"><path data-flow d="M706 216L706 132"/><path d="M710 139L706 132L702 139"/><path d="M702 209L706 216L710 209"/><text x="700" y="178" text-anchor="end" class="muted">Electron IPC</text></g>
+  <g data-part="e-cli"><path data-flow d="M516 352L516 300"/><path d="M520 307L516 300L512 307"/><text x="524" y="332" text-anchor="start" class="muted">stdio</text></g>
+  <g data-part="drop"><path d="M638 356l12 12M650 356l-12 12"/><text x="660" y="360" class="muted">Any other address:</text><text x="660" y="376" font-weight="600">dropped by main</text></g>
+</svg>

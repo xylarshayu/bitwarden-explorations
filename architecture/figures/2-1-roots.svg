@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 408">
+  <g data-part="classes"><path class="box" d="M250 16h288l12 12v48h-300z"/><path d="M538 16v12h12"/><text x="262" y="38" font-weight="600">Service classes</text><text x="262" y="56" class="muted">plain TypeScript in libs/common and other libs</text><text x="262" y="72" class="muted">for example DefaultConfigService</text></g>
+  <g data-part="g-angular" data-role="hidden"><rect x="16" y="108" width="440" height="284" rx="8"/></g>
+  <text x="28" y="128" class="muted">Put together by Angular (a list of providers)</text>
+  <g data-part="g-hand" data-role="hidden"><rect x="472" y="108" width="312" height="284" rx="8"/></g>
+  <text x="484" y="128" class="muted">Put together by hand (new, in order)</text>
+  <g data-part="jslib"><rect class="box" x="32" y="140" width="408" height="60" rx="4"/><text x="44" y="162" font-weight="600">JslibServicesModule</text><text x="44" y="180" class="muted">the shared list: 219 providers</text><text x="44" y="196" class="muted">libs/angular/src/services/jslib-services.module.ts</text></g>
+  <g data-part="r-web"><rect class="box" x="32" y="256" width="128" height="120" rx="4"/><path d="M32 270h128"/><circle cx="41" cy="263" r="1.5"/><circle cx="49" cy="263" r="1.5"/><circle cx="57" cy="263" r="1.5"/><text x="44" y="290" font-weight="600">Web tab</text><text x="44" y="308" class="muted">core.module.ts</text><text x="44" y="324" class="muted">65 providers</text><text x="44" y="340" class="muted">of its own</text></g>
+  <g data-part="r-popup"><rect class="box" x="172" y="256" width="128" height="120" rx="4"/><path d="M172 270h128"/><circle cx="181" cy="263" r="1.5"/><circle cx="189" cy="263" r="1.5"/><circle cx="197" cy="263" r="1.5"/><text x="184" y="290" font-weight="600">Browser popup</text><text x="184" y="308" class="muted">services.module.ts</text><text x="184" y="324" class="muted">93 providers</text><text x="184" y="340" class="muted">of its own</text></g>
+  <g data-part="r-renderer"><rect class="box" x="312" y="256" width="128" height="120" rx="4"/><path d="M312 270h128"/><circle cx="321" cy="263" r="1.5"/><circle cx="329" cy="263" r="1.5"/><circle cx="337" cy="263" r="1.5"/><text x="324" y="290" font-weight="600">Desktop renderer</text><text x="324" y="308" class="muted">services.module.ts</text><text x="324" y="324" class="muted">77 providers</text><text x="324" y="340" class="muted">of its own</text></g>
+  <g data-part="e-web"><path data-flow d="M96 200L96 256"/><path d="M92 249L96 256L100 249"/></g>
+  <g data-part="e-popup"><path data-flow d="M236 200L236 256"/><path d="M232 249L236 256L240 249"/></g>
+  <g data-part="e-renderer"><path data-flow d="M376 200L376 256"/><path d="M372 249L376 256L380 249"/></g>
+  <g data-part="r-background"><rect class="box" x="488" y="140" width="280" height="68" rx="4"/><text x="500" y="162" font-weight="600">Browser background</text><text x="500" y="180" class="muted">class MainBackground</text><text x="500" y="196" class="muted">main.background.ts: 2,480 lines, 178 new</text></g>
+  <g data-part="r-cli"><rect class="box" x="488" y="220" width="280" height="84" rx="4"/><path d="M488 234h280"/><path d="M496 224l4 3l-4 3M503 230h6"/><text x="500" y="254" font-weight="600">CLI</text><text x="500" y="272" class="muted">class ServiceContainer</text><text x="500" y="288" class="muted">service-container.ts: 1,308 lines, 128 new</text></g>
+  <g data-part="r-main"><rect class="box" x="488" y="316" width="280" height="64" rx="4"/><text x="500" y="338" font-weight="600">Desktop main process</text><text x="500" y="356" class="muted">class Main</text><text x="500" y="372" class="muted">main.ts: 600 lines, 49 new; a small subset</text></g>
+  <g data-part="e-classes-angular"><path data-flow d="M330 76L330 108"/><path d="M326 101L330 108L334 101"/></g>
+  <g data-part="e-classes-hand"><path data-flow d="M520 76L520 108"/><path d="M516 101L520 108L524 101"/></g>
+</svg>

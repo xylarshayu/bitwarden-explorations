@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400">
+<g data-role="hidden"><rect x="8" y="8" width="704" height="108" rx="8" fill="none"/></g>
+<text x="20" y="28" class="muted">sdk-internal</text>
+<g data-role="hidden"><rect x="8" y="128" width="704" height="108" rx="8" fill="none"/></g>
+<text x="20" y="148" class="muted">npm registry</text>
+<g data-role="hidden"><rect x="8" y="248" width="704" height="144" rx="8" fill="none"/></g>
+<text x="20" y="268" class="muted">clients</text>
+<g data-part="pr"><rect class="box" x="20" y="44" width="148" height="56" rx="4"/><text x="94" y="68" text-anchor="middle" font-weight="600">Pull request</text><text x="94" y="84" text-anchor="middle" class="muted">a Rust change</text></g>
+<g data-part="ci"><rect class="box" x="200" y="44" width="148" height="56" rx="4"/><text x="274" y="68" text-anchor="middle" font-weight="600">CI on the pull request</text><text x="274" y="84" text-anchor="middle" class="muted">tests, lint, WASM build</text></g>
+<g data-part="merge"><rect class="box" x="380" y="44" width="148" height="56" rx="4"/><text x="454" y="68" text-anchor="middle" font-weight="600">Merge to main</text><text x="454" y="84" text-anchor="middle" class="muted">one commit on main</text></g>
+<g data-part="build"><rect class="box" x="560" y="44" width="140" height="56" rx="4"/><text x="630" y="68" text-anchor="middle" font-weight="600">Build on main</text><text x="630" y="84" text-anchor="middle" class="muted">two npm packages</text></g>
+<g data-part="npm" data-accent=""><rect class="box" x="380" y="164" width="320" height="56" rx="4"/><text x="540" y="188" text-anchor="middle" font-weight="600" class="mono">@bitwarden/sdk-internal</text><text x="540" y="204" text-anchor="middle" class="muted">0.2.0-main.N, a new N for every merge</text></g>
+<g data-part="check" data-accent=""><rect class="box" x="20" y="300" width="328" height="64" rx="4"/><text x="184" y="320" text-anchor="middle" font-weight="600">sdk-breaking-change-check</text><text x="184" y="336" text-anchor="middle" class="muted">type-checks clients main against the build</text><text x="184" y="352" text-anchor="middle" class="muted">a detected break never fails the job</text></g>
+<g data-part="bot"><rect class="box" x="380" y="300" width="148" height="64" rx="4"/><text x="454" y="320" text-anchor="middle" font-weight="600">Bot pull request</text><text x="454" y="336" text-anchor="middle" class="muted">Update sdk-internal</text><text x="454" y="352" text-anchor="middle" class="muted">to 0.2.0-main.N</text></g>
+<g data-part="human"><rect class="box" x="560" y="300" width="140" height="64" rx="4"/><text x="630" y="320" text-anchor="middle" font-weight="600">A person merges</text><text x="630" y="336" text-anchor="middle" class="muted">the pin moves in</text><text x="630" y="352" text-anchor="middle" class="mono muted">package.json</text></g>
+<g data-part="e-pr-ci"><path data-flow="" d="M168 72L200 72" fill="none"/><path d="M193 76L200 72L193 68" fill="none"/></g>
+<g data-part="e-ci-merge"><path data-flow="" d="M348 72L380 72" fill="none"/><path d="M373 76L380 72L373 68" fill="none"/></g>
+<g data-part="e-merge-build"><path data-flow="" d="M528 72L560 72" fill="none"/><path d="M553 76L560 72L553 68" fill="none"/></g>
+<g data-part="e-build-npm"><path data-flow="" d="M630 100L630 164" fill="none"/><path d="M626 157L630 164L634 157" fill="none"/></g>
+<g data-part="e-npm-bot"><path data-flow="" d="M454 220L454 300" fill="none"/><path d="M450 293L454 300L458 293" fill="none"/></g>
+<g data-part="e-bot-human"><path data-flow="" d="M528 332L560 332" fill="none"/><path d="M553 336L560 332L553 328" fill="none"/></g>
+<g data-part="e-check"><path data-flow="" d="M274 100L274 300" fill="none"/><path d="M270 293L274 300L278 293" fill="none"/><path d="M278 107L274 100L270 107" fill="none"/><text x="166" y="184" class="muted">comment and label</text></g>
+</svg>

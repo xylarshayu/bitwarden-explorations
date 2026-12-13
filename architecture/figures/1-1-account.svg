@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 468">
+  <g data-role="guide"><rect x="180" y="16" width="524" height="156" rx="6"/><rect x="180" y="204" width="524" height="168" rx="6"/></g>
+  <text x="196" y="40" font-weight="600">Individual vault</text>
+  <text x="688" y="40" text-anchor="end" class="muted">private to you</text>
+  <text x="196" y="228" font-weight="600">Organization</text>
+  <text x="688" y="228" text-anchor="end" class="muted">a family or a company, shared</text>
+  <g data-part="you"><rect class="box" x="16" y="150" width="108" height="56" rx="4"/><circle cx="32" cy="167" r="2.6"/><path d="M27 176a5 5 0 0 1 10 0"/><text x="48" y="174" font-weight="600">You</text><text x="48" y="190" class="muted">one account</text></g>
+  <g data-part="folders"><rect class="box" x="196" y="60" width="172" height="92" rx="4"/><text x="208" y="94" font-weight="600">Folders</text><text x="208" y="110" class="muted">your own grouping of</text><text x="208" y="126" class="muted">any item you can see</text></g>
+  <g data-part="items"><rect class="box" x="436" y="64" width="256" height="92" rx="4"/><rect class="box" x="432" y="60" width="256" height="92" rx="4"/><path d="M443 84h7l3 3v9h-10z"/><path class="muted" d="M445 89h6M445 92h6"/><text x="464" y="94" font-weight="600">Items</text><text x="464" y="110" class="muted">Login, Card, Identity,</text><text x="464" y="126" class="muted">Secure note, SSH key</text></g>
+  <g data-part="e-group"><path data-flow="" d="M368 106L432 106"/><path d="M425 110L432 106L425 102"/><text x="400" y="98" text-anchor="middle" class="muted">group</text></g>
+  <g data-part="members"><rect class="box" x="200" y="256" width="120" height="96" rx="4"/><rect class="box" x="196" y="252" width="120" height="96" rx="4"/><circle cx="212" cy="289" r="2.6"/><path d="M207 298a5 5 0 0 1 10 0"/><text x="228" y="296" font-weight="600">Members</text><text x="228" y="312" class="muted">with roles</text></g>
+  <g data-part="collections"><rect class="box" x="368" y="256" width="148" height="96" rx="4"/><rect class="box" x="364" y="252" width="148" height="96" rx="4"/><text x="376" y="288" font-weight="600">Collections</text><text x="376" y="304" class="muted">shared sets of items,</text><text x="376" y="320" class="muted">access is set here</text></g>
+  <g data-part="orgitems"><rect class="box" x="564" y="256" width="128" height="96" rx="4"/><rect class="box" x="560" y="252" width="128" height="96" rx="4"/><path d="M571 278h7l3 3v9h-10z"/><path class="muted" d="M573 283h6M573 286h6"/><text x="592" y="288" font-weight="600">Items</text><text x="592" y="304" class="muted">owned by the</text><text x="592" y="320" class="muted">organization</text></g>
+  <g data-part="e-access"><path data-flow="" d="M316 300L364 300"/><path d="M357 304L364 300L357 296"/><text x="340" y="292" text-anchor="middle" class="muted">reach</text></g>
+  <g data-part="e-hold"><path data-flow="" d="M512 300L560 300"/><path d="M553 304L560 300L553 296"/><text x="536" y="292" text-anchor="middle" class="muted">hold</text></g>
+  <g data-part="e-owns"><path data-flow="" d="M124 166L152 166L152 106L180 106"/><path d="M173 110L180 106L173 102"/><text x="146" y="132" text-anchor="end" class="muted">owns</text></g>
+  <g data-part="e-joins"><path data-flow="" d="M124 190L152 190L152 300L180 300"/><path d="M173 304L180 300L173 296"/><text x="146" y="252" text-anchor="end" class="muted">joins</text></g>
+  <g data-part="send"><rect class="box" x="196" y="400" width="260" height="52" rx="4"/><path d="M213 412l-5 7h4l-1 5l5 -7h-4z"/><text x="228" y="422" font-weight="600">Send</text><text x="228" y="438" class="muted">a link to one text, file or item</text></g>
+  <g data-part="anyone"><rect class="box" x="540" y="400" width="164" height="52" rx="4"/><circle cx="556" cy="415" r="2.6"/><path d="M551 424a5 5 0 0 1 10 0"/><text x="572" y="422" font-weight="600">Anyone</text><text x="572" y="438" class="muted">no account needed</text></g>
+  <g data-part="e-share"><path data-flow="" d="M70 206L70 426L196 426"/><path d="M189 430L196 426L189 422"/><text x="82" y="418" text-anchor="start" class="muted">shares with</text></g>
+  <g data-part="e-open"><path data-flow="" d="M456 426L540 426"/><path d="M533 430L540 426L533 422"/><text x="498" y="418" text-anchor="middle" class="muted">opens</text></g>
+</svg>

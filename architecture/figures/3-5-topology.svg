@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 808 472">
+<g data-role="hidden"><rect x="8" y="8" width="292" height="300" rx="8" fill="none"/></g>
+<text x="20" y="28" class="muted">Browser</text>
+<g data-role="hidden"><rect x="8" y="320" width="292" height="112" rx="8" fill="none"/></g>
+<text x="20" y="340" class="muted">Terminal</text>
+<g data-role="hidden"><rect x="576" y="8" width="224" height="424" rx="8" fill="none"/></g>
+<text x="588" y="28" class="muted">Desktop app</text>
+<g data-part="web"><rect class="box" x="20" y="44" width="120" height="48" rx="4"/><text x="80" y="64" text-anchor="middle" font-weight="600">Web vault tab</text><text x="80" y="80" text-anchor="middle" class="mono muted">Web</text></g>
+<g data-part="cs"><rect class="box" x="20" y="128" width="120" height="48" rx="4" stroke-dasharray="4 4"/><text x="80" y="148" text-anchor="middle" class="muted">content script</text><text x="80" y="164" text-anchor="middle" class="muted">every https page</text></g>
+<g data-part="popup"><rect class="box" x="148" y="44" width="140" height="48" rx="4"/><text x="218" y="64" text-anchor="middle" font-weight="600">Popup</text><text x="218" y="80" text-anchor="middle" class="mono muted">BrowserForeground</text></g>
+<g data-part="bg" data-accent=""><rect class="box" x="20" y="216" width="248" height="56" rx="4"/><text x="144" y="240" text-anchor="middle" font-weight="600">Extension background</text><text x="144" y="256" text-anchor="middle" class="mono muted">BrowserBackground</text></g>
+<g data-part="cli"><rect class="box" x="20" y="356" width="248" height="48" rx="4"/><text x="144" y="376" text-anchor="middle" font-weight="600">CLI process</text><text x="144" y="392" text-anchor="middle" class="mono muted">Cli</text></g>
+<g data-part="proxy-ext"><rect class="box" x="404" y="220" width="108" height="48" rx="4" stroke-dasharray="4 4"/><text x="458" y="240" text-anchor="middle" font-weight="600" class="mono">desktop_proxy</text><text x="458" y="256" text-anchor="middle" class="muted">child process</text></g>
+<g data-part="proxy-cli"><rect class="box" x="404" y="356" width="108" height="48" rx="4" stroke-dasharray="4 4"/><text x="458" y="376" text-anchor="middle" font-weight="600" class="mono">desktop_proxy</text><text x="458" y="392" text-anchor="middle" class="muted">child process</text></g>
+<g data-part="renderer"><rect class="box" x="588" y="44" width="200" height="56" rx="4"/><text x="688" y="68" text-anchor="middle" font-weight="600">Desktop renderer (the window)</text><text x="688" y="84" text-anchor="middle" class="mono muted">DesktopRenderer</text></g>
+<g data-part="main" data-accent=""><rect class="box" x="588" y="208" width="200" height="72" rx="4"/><text x="688" y="232" text-anchor="middle" font-weight="600">Desktop main process</text><text x="688" y="248" text-anchor="middle" class="mono muted">DesktopMain</text><text x="688" y="264" text-anchor="middle" class="muted">relays to and from window</text></g>
+<g data-part="e-web-cs"><path data-flow="" d="M80 92L80 128" fill="none"/><path d="M76 121L80 128L84 121" fill="none"/><text x="88" y="114" class="muted">window.postMessage</text></g>
+<g data-part="e-cs-bg"><path data-flow="" d="M80 176L80 216" fill="none"/><path d="M76 209L80 216L84 209" fill="none"/><text x="88" y="200" class="muted">runtime.sendMessage</text></g>
+<g data-part="e-popup-bg"><path data-flow="" d="M232 92L232 216" fill="none"/><path d="M228 209L232 216L236 209" fill="none"/><text x="240" y="132" class="muted">port</text></g>
+<g data-part="e-bg-proxy"><path data-flow="" d="M268 244L404 244" fill="none"/><path d="M397 248L404 244L397 240" fill="none"/><text x="306" y="236" class="muted">native messaging</text><text x="306" y="260" class="muted">(stdio)</text></g>
+<g data-part="e-proxy-main"><path data-flow="" d="M512 244L588 244" fill="none"/><path d="M581 248L588 244L581 240" fill="none"/><text x="518" y="236" class="muted">socket bw</text></g>
+<g data-part="e-cli-proxy"><path data-flow="" d="M268 380L404 380" fill="none"/><path d="M397 384L404 380L397 376" fill="none"/><text x="306" y="372" class="muted">stdio</text></g>
+<g data-part="e-proxy2-main"><path data-flow="" d="M512 380L688 380L688 280" fill="none"/><path d="M692 287L688 280L684 287" fill="none"/><text x="696" y="332" class="muted">socket bw</text></g>
+<g data-part="e-main-renderer"><path data-flow="" d="M688 208L688 100" fill="none"/><path d="M692 107L688 100L684 107" fill="none"/><path d="M684 201L688 208L692 201" fill="none"/><text x="696" y="158" class="muted">Electron IPC</text></g>
+<text x="8" y="456" class="muted">Solid box: runs its own IpcClient.  Dashed box: only carries bytes.  Arrow: who opens the link.</text>
+</svg>

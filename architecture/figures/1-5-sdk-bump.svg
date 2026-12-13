@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300">
+  <text x="12" y="24" font-weight="600">In sdk-internal</text>
+  <text x="258" y="24" font-weight="600">Published build</text>
+  <text x="522" y="24" font-weight="600">Pull request opened by a bot</text>
+  <g data-part="sdk-main"><rect class="box" x="12" y="128" width="156" height="68" rx="4"/><text x="24" y="150" font-weight="600">A merge to main</text><text x="24" y="166" class="muted">one merged</text><text x="24" y="182" class="muted">pull request</text></g>
+  <g data-part="npm"><rect class="box" x="258" y="38" width="180" height="68" rx="4"/><text x="270" y="60" font-weight="600">Two npm packages</text><text x="270" y="76" class="muted">WebAssembly,</text><text x="270" y="92" class="muted">0.2.0-main.N</text></g>
+  <g data-part="clients"><rect class="box" x="522" y="38" width="186" height="68" rx="4"/><text x="534" y="60" font-weight="600">in clients</text><text x="534" y="76" class="muted">one rolling PR:</text><text x="534" y="92" class="muted">Update sdk-internal to</text></g>
+  <g data-part="e-sdk-npm"><path data-flow="" d="M212 162L212 72L258 72"/><path d="M251 76L258 72L251 68"/></g>
+  <g data-part="e-npm-clients"><path data-flow="" d="M438 72L522 72"/><path d="M515 76L522 72L515 68"/></g>
+  <g data-part="maven"><rect class="box" x="258" y="128" width="180" height="68" rx="4"/><text x="270" y="150" font-weight="600">A Maven artifact</text><text x="270" y="166" class="muted">Kotlin bindings,</text><text x="270" y="182" class="muted">on GitHub Packages</text></g>
+  <g data-part="android"><rect class="box" x="522" y="128" width="186" height="68" rx="4"/><text x="534" y="150" font-weight="600">in android</text><text x="534" y="166" class="muted">updates the version</text><text x="534" y="182" class="muted">the app pins</text></g>
+  <g data-part="e-sdk-maven"><path data-flow="" d="M168 162L258 162"/><path d="M251 166L258 162L251 158"/></g>
+  <g data-part="e-maven-android"><path data-flow="" d="M438 162L522 162"/><path d="M515 166L522 162L515 158"/></g>
+  <g data-part="swift"><rect class="box" x="258" y="218" width="180" height="68" rx="4"/><text x="270" y="240" font-weight="600">An sdk-swift release</text><text x="270" y="256" class="muted">Swift bindings,</text><text x="270" y="272" class="muted">an XCFramework</text></g>
+  <g data-part="ios"><rect class="box" x="522" y="218" width="186" height="68" rx="4"/><text x="534" y="240" font-weight="600">in ios</text><text x="534" y="256" class="muted">updates the revision</text><text x="534" y="272" class="muted">the app pins</text></g>
+  <g data-part="e-sdk-swift"><path data-flow="" d="M212 162L212 252L258 252"/><path d="M251 256L258 252L251 248"/></g>
+  <g data-part="e-swift-ios"><path data-flow="" d="M438 252L522 252"/><path d="M515 256L522 252L515 248"/></g>
+</svg>

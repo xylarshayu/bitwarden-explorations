@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 324">
+  <g data-part="inputs"><rect class="box" x="16" y="20" width="232" height="176" rx="4"/><text x="28" y="42" font-weight="600">Seven inputs, read from state</text><text x="28" y="60" class="muted">server addresses</text><text x="28" y="76" class="muted">the account</text><text x="28" y="92" class="muted">KDF settings</text><text x="28" y="108" class="muted">account cryptographic state</text><text x="28" y="124" class="muted">the user key</text><text x="28" y="140" class="muted">organization keys</text><text x="28" y="156" class="muted">V2 upgrade token</text></g>
+  <g data-part="ready"><rect class="box" x="16" y="216" width="232" height="62" rx="4"/><text x="28" y="238" font-weight="600" class="mono">SdkLoadService.Ready</text><text x="28" y="256" class="muted">the WebAssembly is loaded</text></g>
+  <g data-part="svc"><rect class="box" x="300" y="104" width="200" height="92" rx="4"/><text x="312" y="126" font-weight="600" class="mono">SdkService</text><text x="312" y="144" class="muted">builds a new client each</text><text x="312" y="160" class="muted">time an input changes</text></g>
+  <g data-part="state"><path class="box" d="M552 247a116 7 0 0 1 232 0v50a116 7 0 0 1 -232 0z"/><path d="M552 247a116 7 0 0 0 232 0"/><text x="564" y="274" font-weight="600">State</text><text x="564" y="292" class="muted">read and written for the SDK</text></g>
+  <g data-part="client" data-accent><rect class="box" x="552" y="104" width="232" height="92" rx="4"/><text x="564" y="126" font-weight="600">User client</text><text x="564" y="144" class="muted">a PasswordManagerClient,</text><text x="564" y="160" class="muted">wrapped in an Rc counter</text></g>
+  <g data-part="caller"><rect class="box" x="552" y="20" width="232" height="62" rx="4"/><text x="564" y="42" font-weight="600">A caller</text><text x="564" y="60" class="muted mono">using ref = rc.take()</text></g>
+  <g data-part="old"><rect class="box" x="300" y="240" width="200" height="62" rx="4"/><text x="312" y="262" font-weight="600">The client before</text><text x="312" y="280" class="muted">marked for disposal</text></g>
+  <g data-part="e-inputs"><path data-flow d="M248 128L300 128"/><path d="M293 132L300 128L293 124"/></g>
+  <g data-part="e-ready"><path data-flow d="M248 247L274 247L274 172L300 172"/><path d="M293 176L300 172L293 168"/></g>
+  <g data-part="e-build"><path data-flow d="M500 150L552 150"/><path d="M545 154L552 150L545 146"/><text x="526" y="138" text-anchor="middle" class="muted">new</text></g>
+  <g data-part="e-repos"><path data-flow d="M668 196L668 240"/><path d="M664 233L668 240L672 233"/><path d="M672 203L668 196L664 203"/></g>
+  <g data-part="e-take"><path data-flow d="M668 82L668 104"/><path d="M664 97L668 104L672 97"/></g>
+  <g data-part="e-free"><path data-flow d="M400 196L400 240" stroke-dasharray="3 5"/><path d="M396 233L400 240L404 233"/></g>
+</svg>

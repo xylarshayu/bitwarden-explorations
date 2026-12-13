@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 388">
+<g data-role="hidden"><rect x="8" y="8" width="200" height="372" rx="8" fill="none"/></g>
+<text x="20" y="28" class="muted">Your TypeScript</text>
+<g data-role="hidden"><rect x="220" y="8" width="168" height="372" rx="8" fill="none"/></g>
+<text x="232" y="28" class="muted">Generated JS glue</text>
+<g data-role="hidden"><rect x="400" y="8" width="312" height="372" rx="8" fill="none"/></g>
+<text x="412" y="28" class="muted">WebAssembly memory (Rust)</text>
+<g data-part="svc"><rect class="box" x="20" y="44" width="176" height="48" rx="4"/><text x="108" y="64" text-anchor="middle" font-weight="600">TypeScript caller</text><text x="108" y="80" text-anchor="middle" class="muted">decrypt(cipher, userId)</text></g>
+<g data-part="rc"><rect class="box" x="20" y="128" width="176" height="48" rx="4"/><text x="108" y="148" text-anchor="middle" font-weight="600">Rc</text><text x="108" y="164" text-anchor="middle" class="muted">counts users of the client</text></g>
+<g data-part="cipher"><rect class="box" x="20" y="212" width="176" height="48" rx="4"/><text x="108" y="232" text-anchor="middle" font-weight="600">Cipher</text><text x="108" y="248" text-anchor="middle" class="muted">encrypted JS object</text></g>
+<g data-part="view"><rect class="box" x="20" y="296" width="176" height="48" rx="4"/><text x="108" y="316" text-anchor="middle" font-weight="600">CipherView</text><text x="108" y="332" text-anchor="middle" class="muted">decrypted, new JS object</text></g>
+<g data-part="handles"><rect class="box" x="240" y="52" width="124" height="48" rx="4"/><rect class="box" x="236" y="48" width="124" height="48" rx="4"/><rect class="box" x="232" y="44" width="124" height="48" rx="4"/><text x="294" y="64" text-anchor="middle" font-weight="600">handle objects</text><text x="294" y="80" text-anchor="middle" class="muted">one pointer each</text></g>
+<g data-part="fin"><rect class="box" x="228" y="136" width="140" height="40" rx="4"/><text x="298" y="160" text-anchor="middle" font-weight="600">FinalizationRegistry</text></g>
+<g data-part="heap"><rect class="box" x="232" y="212" width="128" height="48" rx="4"/><text x="296" y="232" text-anchor="middle" font-weight="600">heap table</text><text x="296" y="248" text-anchor="middle" class="muted">JS values, by index</text></g>
+<g data-part="promise"><rect class="box" x="232" y="296" width="128" height="48" rx="4"/><text x="296" y="316" text-anchor="middle" font-weight="600">Promise</text><text x="296" y="332" text-anchor="middle" class="muted">resolves or rejects</text></g>
+<g data-part="client"><rect class="box" x="412" y="44" width="288" height="48" rx="4"/><text x="556" y="64" text-anchor="middle" font-weight="600">VaultClient, CiphersClient structs</text><text x="556" y="80" text-anchor="middle" class="muted">each holds a clone of the user's Client</text></g>
+<g data-part="keystore" data-accent=""><rect class="box" x="564" y="128" width="136" height="48" rx="4"/><text x="632" y="148" text-anchor="middle" font-weight="600">KeyStore</text><text x="632" y="164" text-anchor="middle" class="muted">keys stay here</text></g>
+<g data-part="shim"><rect class="box" x="428" y="212" width="112" height="132" rx="4"/><text x="484" y="258" text-anchor="middle" font-weight="600">generated shim</text><text x="484" y="274" text-anchor="middle" class="muted">converts</text><text x="484" y="290" text-anchor="middle" class="muted">arguments</text><text x="484" y="306" text-anchor="middle" class="muted">and result</text></g>
+<g data-part="method"><rect class="box" x="564" y="254" width="136" height="48" rx="4"/><text x="632" y="274" text-anchor="middle" font-weight="600">CiphersClient</text><text x="632" y="290" text-anchor="middle" class="muted">.decrypt()</text></g>
+<g data-part="e-take"><path data-flow="" d="M108 92L108 128" fill="none"/><path d="M104 121L108 128L112 121" fill="none"/></g>
+<g data-part="e-call"><path data-flow="" d="M196 68L232 68" fill="none"/><path d="M225 72L232 68L225 64" fill="none"/></g>
+<g data-part="e-ptr"><path data-flow="" d="M368 68L412 68" fill="none" stroke-dasharray="3 5"/><path d="M405 72L412 68L405 64" fill="none"/></g>
+<g data-part="e-gc"><path data-flow="" d="M296 136L296 100" fill="none" stroke-dasharray="3 5"/><path d="M300 107L296 100L292 107" fill="none"/></g>
+<g data-part="e-in"><path data-flow="" d="M196 236L232 236" fill="none"/><path d="M225 240L232 236L225 232" fill="none"/></g>
+<g data-part="e-in2"><path data-flow="" d="M360 236L428 236" fill="none"/><path d="M421 240L428 236L421 232" fill="none"/><text x="394" y="228" text-anchor="middle" class="muted">copy in</text></g>
+<g data-part="e-run"><path data-flow="" d="M540 278L564 278" fill="none"/><path d="M557 282L564 278L557 274" fill="none"/><path d="M547 274L540 278L547 282" fill="none"/></g>
+<g data-part="e-key"><path data-flow="" d="M632 254L632 176" fill="none"/><path d="M636 183L632 176L628 183" fill="none"/><path d="M628 247L632 254L636 247" fill="none"/></g>
+<g data-part="e-out"><path data-flow="" d="M428 320L360 320" fill="none"/><path d="M367 316L360 320L367 324" fill="none"/><text x="394" y="312" text-anchor="middle" class="muted">copy out</text></g>
+<g data-part="e-out2"><path data-flow="" d="M232 320L196 320" fill="none"/><path d="M203 316L196 320L203 324" fill="none"/></g>
+</svg>

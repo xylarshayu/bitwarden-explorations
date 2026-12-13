@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+<g data-part="o-0"><text x="196" y="36" text-anchor="end" font-weight="600">Key Management</text><rect class="solid" x="208" y="24" width="400" height="16" rx="2"/><text x="616" y="36" class="muted">72,527</text></g>
+<g data-part="o-1"><text x="196" y="68" text-anchor="end" font-weight="600">No owner (generated API)</text><rect class="box" x="208" y="56" width="357" height="16" rx="2" stroke-dasharray="4 4"/><text x="573" y="68" class="muted">64,793</text></g>
+<g data-part="o-2" data-accent=""><text x="196" y="100" text-anchor="end" font-weight="600">Platform</text><rect class="solid" x="208" y="88" width="281" height="16" rx="2"/><rect class="box" x="489" y="88" width="33" height="16" rx="2"/><text x="530" y="100" class="muted">51,015  + 5,975 shared</text></g>
+<g data-part="o-3"><text x="196" y="132" text-anchor="end" font-weight="600">Tools</text><rect class="solid" x="208" y="120" width="255" height="16" rx="2"/><text x="471" y="132" class="muted">46,236</text></g>
+<g data-part="o-4"><text x="196" y="164" text-anchor="end" font-weight="600">PAM</text><rect class="solid" x="208" y="152" width="184" height="16" rx="2"/><text x="400" y="164" class="muted">33,310</text></g>
+<g data-part="o-5"><text x="196" y="196" text-anchor="end" font-weight="600">Vault</text><rect class="solid" x="208" y="184" width="144" height="16" rx="2"/><text x="360" y="196" class="muted">26,124</text></g>
+<g data-part="o-6"><text x="196" y="228" text-anchor="end" font-weight="600">Auth</text><rect class="solid" x="208" y="216" width="91" height="16" rx="2"/><text x="307" y="228" class="muted">16,430</text></g>
+<g data-part="o-7"><text x="196" y="260" text-anchor="end" font-weight="600">Admin Console</text><rect class="solid" x="208" y="248" width="53" height="16" rx="2"/><text x="269" y="260" class="muted">9,601</text></g>
+<g data-part="o-8"><text x="196" y="292" text-anchor="end" font-weight="600">Desktop Native</text><rect class="solid" x="208" y="280" width="4" height="16" rx="2"/><text x="220" y="292" class="muted">677</text></g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 404">
+  <g data-role="hidden"><rect x="16" y="16" width="284" height="304" rx="8"/></g>
+  <text x="28" y="36" class="muted">One frame of a web page</text>
+  <g data-part="trigger"><rect class="box" x="28" y="44" width="260" height="48" rx="4"/><text x="40" y="66" font-weight="600">Trigger script</text><text x="40" y="84" class="muted">listed in the manifest, in every frame</text></g>
+  <g data-part="init"><rect class="box" x="28" y="124" width="260" height="72" rx="4"/><text x="40" y="146" font-weight="600">AutofillInit</text><text x="40" y="164" class="muted">the injected content script:</text><text x="40" y="180" class="muted">scans fields, replays fill scripts</text></g>
+  <g data-part="form"><rect class="box" x="28" y="220" width="260" height="84" rx="4"/><path d="M28 234h260"/><circle cx="37" cy="227" r="1.5"/><circle cx="45" cy="227" r="1.5"/><circle cx="53" cy="227" r="1.5"/><text x="40" y="254" font-weight="600">The page's form</text><text x="40" y="272" class="muted">username field</text><text x="40" y="288" class="muted">password field</text></g>
+  <g data-role="hidden"><rect x="372" y="16" width="412" height="292" rx="8"/></g>
+  <text x="384" y="36" class="muted">Background</text>
+  <g data-part="runtime"><rect class="box" x="384" y="44" width="180" height="48" rx="4"/><text x="396" y="66" font-weight="600">RuntimeBackground</text><text x="396" y="84" class="muted">routes messages</text></g>
+  <g data-part="injector"><rect class="box" x="592" y="44" width="180" height="48" rx="4"/><text x="604" y="66" font-weight="600">Script injector</text><text x="604" y="84" class="muted">refuses blocked sites</text></g>
+  <g data-part="autofill"><rect class="box" x="384" y="140" width="180" height="80" rx="4"/><text x="396" y="162" font-weight="600">AutofillService</text><text x="396" y="180" class="muted">collects page details,</text><text x="396" y="196" class="muted">builds the fill script</text></g>
+  <g data-part="orchestrator"><rect class="box" x="592" y="140" width="180" height="80" rx="4"/><text x="604" y="162" font-weight="600">Autofill orchestrator</text><text x="604" y="180" class="muted">queues per tab, frame:</text><text x="604" y="196" class="muted">read, select, check, commit</text></g>
+  <g data-part="ciphers"><rect class="box" x="592" y="244" width="180" height="48" rx="4"/><text x="604" y="266" font-weight="600">CipherService</text><text x="604" y="284" class="muted">items matching the address</text></g>
+  <g data-part="shortcut"><rect class="box" x="384" y="340" width="180" height="48" rx="4"/><text x="396" y="362" font-weight="600">Keyboard shortcut</text><text x="396" y="380" class="muted">Ctrl+Shift+L</text></g>
+  <g data-part="e-trigger"><path data-flow d="M288 68L384 68"/><path d="M377 72L384 68L377 64"/><text x="336" y="62" text-anchor="middle" class="muted">ask to inject</text></g>
+  <g data-part="e-runtime-injector"><path data-flow d="M564 68L592 68"/><path d="M585 72L592 68L585 64"/></g>
+  <g data-part="e-inject"><path data-flow d="M682 92L682 116L330 116L330 138L288 138"/><path d="M295 134L288 138L295 142"/><text x="470" y="110" text-anchor="middle" class="muted mono">executeScript</text></g>
+  <g data-part="e-details"><path data-flow d="M288 164L384 164"/><path d="M377 168L384 164L377 160"/><text x="336" y="158" text-anchor="middle" class="muted">page details</text></g>
+  <g data-part="e-fill"><path data-flow d="M384 188L288 188"/><path d="M295 184L288 188L295 192"/><text x="336" y="206" text-anchor="middle" class="muted mono">fillForm</text></g>
+  <g data-part="e-set"><path data-flow d="M158 196L158 220"/><path d="M154 213L158 220L162 213"/><text x="166" y="213" text-anchor="start" class="muted">sets values</text></g>
+  <g data-part="e-shortcut"><path data-flow d="M564 364L578 364L578 204L592 204"/><path d="M585 208L592 204L585 200"/></g>
+  <g data-part="e-orch-autofill"><path data-flow d="M592 172L564 172"/><path d="M571 168L564 172L571 176"/></g>
+  <g data-part="e-ciphers"><path data-flow d="M682 220L682 244"/><path d="M678 237L682 244L686 237"/></g>
+</svg>
