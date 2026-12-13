@@ -9,7 +9,7 @@ The pages were drafted by AI agents. This file records what has been done since 
 - **14 December 2026, three statements found after the first pass.** Reading the same code for another page turned up three statements the passes above had let through, and each was checked against the pinned commits before it was changed. [Page 1.2](../architecture/1-2-life-of-one-secret.md) named ASP.NET's own password hasher where the server uses Bitwarden's `UserPasswordHasher`, which [page 1.3](../architecture/1-3-one-action-end-to-end.md) already said. [Page 2.6](../architecture/2-6-how-processes-talk.md) still spoke of three message systems in one sentence and one chapter title after the rest of the page had been corrected to two. [Page 3.3](../architecture/3-3-crypto-and-keys.md) gave a passkey's PRF output as the example for `SecretProtectedKeyEnvelope`, which passkey unlock does not use today. The table counts them.
 - **Counts on [page 1.4](../architecture/1-4-teams-and-ownership.md)** come from [`tools/codeowners-share.py`](../tools/codeowners-share.py), which anyone can run on the three checkouts.
 
-Nothing on the architecture pages has been run. [local-setup.md](local-setup.md) is the one page backed by a running build.
+Nothing on the architecture pages has been run. [local-setup.md](local-setup.md) and [local-setup-from-zero.md](local-setup-from-zero.md) are the two pages backed by a running build.
 
 ## Page by page
 

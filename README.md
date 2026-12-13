@@ -16,6 +16,7 @@ The notes grew out of a few weeks of on-and-off poking around Bitwarden's public
 - **[architecture/](architecture/):** 34 pages and an index on how the system is built, in four parts: the whole, the TypeScript clients, the Rust SDK and the server. Each page answers one question, opens with the short answer and a figure, and links to the code at a pinned commit.
 - **[docs/conventions.md](docs/conventions.md):** the written rules of the `clients` repository in one list, each with where it is written and what enforces it.
 - **[docs/local-setup.md](docs/local-setup.md):** the web vault built from source and run against the published Bitwarden lite server on a Mac, with what went wrong on the way. The scripts are in [local-setup/](local-setup/).
+- **[docs/local-setup-from-zero.md](docs/local-setup-from-zero.md):** the same setup for someone who has never built the clients: every step in order, with what I saw, how long it took and the most likely failure. It adds the CLI, the extension, the desktop app and a locally built SDK.
 - **[docs/checks.md](docs/checks.md):** what has been checked on each page, and by whom.
 - **[self-reviews/](self-reviews/):** notes on my own pull requests. None yet, only the template.
 - **[tools/](tools/):** the scripts that render the pages, put the rendered pages on a `gh-pages` branch, and count code ownership.
@@ -56,7 +57,7 @@ Every page says under its title which commits it was read at, and one of three t
 
 The limits:
 
-- **The architecture pages were read, not run.** They are a reading of the source. The only page backed by a running build is [docs/local-setup.md](docs/local-setup.md), and that was one run on one Mac.
+- **The architecture pages were read, not run.** They are a reading of the source. The only pages backed by a running build are [docs/local-setup.md](docs/local-setup.md) and [docs/local-setup-from-zero.md](docs/local-setup-from-zero.md), and each was one run on one Mac.
 - **Agents drafted the pages, and I have not read every one closely yet.** A second agent pass re-read every page against the pinned commits and corrected about one statement in eight. [docs/checks.md](docs/checks.md) has the count for each page and a column for the pages I have read closely myself. That pass shows how much the drafts needed, not how much is left.
 - **It is a snapshot.** Everything was read at commits from 11 December 2026. Links are pinned to those commits, so they keep showing what the page saw while `main` moves on.
 - **It is a reading from the code alone.** The code shows what is there, not why. Where a page guesses at a reason it says INFERENCE.

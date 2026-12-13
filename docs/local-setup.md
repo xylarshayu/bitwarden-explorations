@@ -2,6 +2,8 @@
 
 **Status: checked against a running build, once.** Everything under "What ran" was run on 13 Dec 2026 on one machine: macOS 26.7.3 on Apple silicon (M5), with `clients` at commit [`707d337e0a`](https://github.com/bitwarden/clients/blob/707d337e0ae7b25fe09659743cca01e063790e84/) and the published Bitwarden lite image `2026.11.3`. The commands were run by an agent on my own machine, in a scratch folder and a throwaway VM. I have not yet repeated them by hand. The last section lists what is still open.
 
+**First time building the clients?** [local-setup-from-zero.md](local-setup-from-zero.md) is the same route written out step by step, from installing the tools to cleaning up, with the CLI, extension, desktop and SDK builds added.
+
 The paths below are this repository's. The run used the same scripts from a scratch folder. `start.sh` and `stop.sh` were tidied afterwards (they now remember and restore the Docker context, and stop waiting after five minutes) and were run once more on the same machine, server only.
 
 The contributing docs describe the full setup, with the server built from source: [server guide](https://github.com/bitwarden/contributing-docs/blob/07fbe909cc3eca56573c95704ed74e55364cd3e3/docs/getting-started/server/guide.md) and [web vault](https://github.com/bitwarden/contributing-docs/blob/07fbe909cc3eca56573c95704ed74e55364cd3e3/docs/getting-started/clients/web-vault/index.mdx). This page covers a narrower case: trying a client-side change against a real server without building the server. It runs the published lite image in a container and points the web vault dev server at it.
