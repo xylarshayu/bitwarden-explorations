@@ -13,6 +13,15 @@ These rules apply to everything added here, by me or by any agent I run.
 - **No names.** Pages describe the code and the written conventions, not the people who wrote them. A name appears only as the author of a public commit or pull request, and only where a link needs it.
 - **Teams by their public handle.** Where ownership matters, a page uses the team handle from the repository's `CODEOWNERS` file.
 
+## Pull request history
+
+The skills in `skills/` use the public pull request history of Bitwarden's repositories. The same rules hold there, with four more:
+
+- **Counts are aggregate.** A number describes a set of pull requests, never a person or a team's standing.
+- **A pull request number appears only as an example of a pattern done well.** No negative statement is attached to a pull request.
+- **Nothing ranks people or teams.**
+- **Raw data stays out.** Responses from GitHub's API carry names, so they are not kept in this repository. Each skill says how its numbers were counted.
+
 ## Every page
 
 - **Says what it was read at.** Each page carries the commits it was read at, and links to code are pinned to those commits, never to a branch.
