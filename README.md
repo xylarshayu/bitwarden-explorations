@@ -9,7 +9,7 @@ Notes on how Bitwarden's public code fits together, written down so the next new
 
 These are one new joiner's working notes. I am an engineer at Bitwarden, starting December 2026, and this is my own notebook. It is unofficial, it is not Bitwarden's documentation, and the company has not endorsed it. It can be wrong, and corrections are welcome.
 
-The notes grew out of a few weeks of on-and-off poking around Bitwarden's public repositories, starting in early November 2026. The pages were drafted with AI agents that I run on my own machines at home, out of that exploring. I am still reading through them and correcting as I go. Nothing from inside the company is ever added here: the only sources are public code and public docs.
+The notes grew out of a few weeks of on-and-off poking around Bitwarden's public repositories, starting in early November 2026. The pages were drafted with AI agents that I run on my own machines at home, out of that exploring. I am still reading through them and correcting as I go. Nothing from inside the company is ever added here: the only sources are public code, public docs and the public pull request history of the same repositories.
 
 ## What is here
 
@@ -18,6 +18,7 @@ The notes grew out of a few weeks of on-and-off poking around Bitwarden's public
 - **[docs/local-setup.md](docs/local-setup.md):** the web vault built from source and run against the published Bitwarden lite server on a Mac, with what went wrong on the way. The scripts are in [local-setup/](local-setup/).
 - **[docs/local-setup-from-zero.md](docs/local-setup-from-zero.md):** the same setup for someone who has never built the clients: every step in order, with what I saw, how long it took and the most likely failure. It adds the CLI, the extension, the desktop app and a locally built SDK.
 - **[docs/checks.md](docs/checks.md):** what has been checked on each page, and by whom.
+- **[skills/](skills/README.md):** three agent skills for the decisions around the code: taking one change from ticket to merge, reviewing, and planning work that spans many pull requests. They are drawn from a year of public pull request history, counted in aggregate, and each recommendation says how strong its evidence is. [docs/skills.md](docs/skills.md) explains each set and what the evaluations showed.
 - **[self-reviews/](self-reviews/):** notes on my own pull requests. None yet, only the template.
 - **[tools/](tools/):** the scripts that render the pages, put the rendered pages on a `gh-pages` branch, and count code ownership.
 
