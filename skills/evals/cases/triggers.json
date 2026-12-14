@@ -1,0 +1,33 @@
+{
+  "note": "Trigger cases for the three skills. expect_skill is the skill that should fire, or null for a near miss where none should. All cases were written after the skill descriptions. Tune a description only against the 'dev' split and report the 'test' split.",
+  "triggers": [
+    { "id": "land-split", "split": "dev", "expect_skill": "landing-bitwarden-changes", "query": "I'm in bitwarden/clients on a ticket that changes the vault item dialog and a shared service in libs/common. The diff is about 700 lines so far. Should I split it, and how?" },
+    { "id": "land-flag", "split": "dev", "expect_skill": "landing-bitwarden-changes", "query": "Working on a Bitwarden server change that adds a field to the sync response for a new client feature. Do I need a feature flag for this PR and what should the description say about it?" },
+    { "id": "land-description", "split": "dev", "expect_skill": "landing-bitwarden-changes", "query": "Write the pull request description for my branch in bitwarden/sdk-internal. It ports the folder client and touches two crates." },
+    { "id": "land-review-pushback", "split": "test", "expect_skill": "landing-bitwarden-changes", "query": "The review bot left six findings on my bitwarden/clients PR and one reviewer asked for a refactor I think is out of scope. How should I handle it before merge?" },
+    { "id": "land-ci-red", "split": "test", "expect_skill": "landing-bitwarden-changes", "query": "First push of my Bitwarden clients PR and three checks are red, one of them is called Enforce Label. What do I do first?" },
+    { "id": "land-start-ticket", "split": "test", "expect_skill": "landing-bitwarden-changes", "query": "Starting PM ticket in bitwarden/clients: move the generator history screen to OnPush and signals while I add an export button. Plan how I should ship this." },
+    { "id": "land-after-revert", "split": "test", "expect_skill": "landing-bitwarden-changes", "query": "My change to the bitwarden browser extension got reverted on main this morning. What is the usual way to land it again?" },
+
+    { "id": "review-other", "split": "dev", "expect_skill": "reviewing-bitwarden-changes", "query": "Review this pull request against bitwarden/clients for me. Diff is in change.diff, description in pr.md." },
+    { "id": "review-self", "split": "dev", "expect_skill": "reviewing-bitwarden-changes", "query": "Before I mark my bitwarden/server branch ready, do a self-review of the diff the way their reviewers would." },
+    { "id": "review-phrasing", "split": "dev", "expect_skill": "reviewing-bitwarden-changes", "query": "I found a possible key-handling problem in a colleague's Bitwarden SDK PR. How should I phrase the comment, and should I request changes or approve with comments?" },
+    { "id": "review-security", "split": "test", "expect_skill": "reviewing-bitwarden-changes", "query": "What should never be waved through when reviewing a change to how the Bitwarden desktop app stores unlock state?" },
+    { "id": "review-bot-triage", "split": "test", "expect_skill": "reviewing-bitwarden-changes", "query": "I'm the reviewer on a bitwarden/clients PR that already has a dozen automated review comments. Which of them matter and what should I look at first?" },
+    { "id": "review-flag-removal", "split": "test", "expect_skill": "reviewing-bitwarden-changes", "query": "Asked to review a 3,000 line flag removal PR in bitwarden/clients that touches my team's folder. What do I check?" },
+
+    { "id": "plan-migration", "split": "dev", "expect_skill": "planning-bitwarden-work", "query": "Plan how we would move bitwarden/clients from Jest to Vitest across all teams. What goes first and how do we report progress?" },
+    { "id": "plan-rollout", "split": "dev", "expect_skill": "planning-bitwarden-work", "query": "We want to change the stored format of an encrypted field in Bitwarden. Chart the rollout across server, clients and self-hosted so nothing breaks for old versions." },
+    { "id": "plan-epic", "split": "dev", "expect_skill": "planning-bitwarden-work", "query": "Break this Bitwarden epic into a sequence of pull requests across server, sdk-internal and clients: move organization key rotation into the SDK." },
+    { "id": "plan-adr", "split": "test", "expect_skill": "planning-bitwarden-work", "query": "I'm drafting an ADR for Bitwarden proposing a new build tool for the browser extension. What does the plan section need so it actually gets adopted?" },
+    { "id": "plan-replan", "split": "test", "expect_skill": "planning-bitwarden-work", "query": "Our Bitwarden clients migration is eight PRs deep in a stack, two have been in review for three weeks. Should we re-plan, and how?" },
+    { "id": "plan-estimate", "split": "test", "expect_skill": "planning-bitwarden-work", "query": "Estimate how long a repo-wide removal of a deprecated service from bitwarden/clients will take and what the first three PRs should be." },
+
+    { "id": "neg-other-repo", "split": "dev", "expect_skill": null, "query": "Review this pull request to the Vaultwarden Rust server for memory safety problems." },
+    { "id": "neg-usage", "split": "dev", "expect_skill": null, "query": "How do I set up Bitwarden's browser extension to autofill on a site with two login forms?" },
+    { "id": "neg-generic-plan", "split": "test", "expect_skill": null, "query": "Plan a migration of our company's React app from webpack to Vite. We have about forty packages." },
+    { "id": "neg-code-only", "split": "test", "expect_skill": null, "query": "Write a TypeScript function that debounces an async callback and add Jest tests for it." },
+    { "id": "neg-self-host", "split": "test", "expect_skill": null, "query": "My self-hosted Bitwarden server shows a 502 after upgrading the Docker images. How do I debug it?" },
+    { "id": "neg-generic-review", "split": "test", "expect_skill": null, "query": "Review this Python script for style problems and suggest improvements." }
+  ]
+}

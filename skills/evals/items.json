@@ -1,0 +1,426 @@
+{
+ "note": "Held-out items used to test the skills. Chosen by a rule fixed before the skills were written (see README.md). Pull request numbers, ticket keys and public commit ids only.",
+ "pins": {
+  "clients": "707d337e0ae7b25fe09659743cca01e063790e84",
+  "server": "98d3ed2bdcdba92612674ea048b3d8a64c9ca890",
+  "sdk-internal": "3bc960095e35f0adfcfe4d24079a9cebe1b10481",
+  "contributing-docs": "07fbe909cc3eca56573c95704ed74e55364cd3e3"
+ },
+ "review": [
+  {
+   "repo": "clients",
+   "number": 17913,
+   "reviewed_sha": "08f162a7b84f4f8ccc38081ed66357f80ef144b5"
+  },
+  {
+   "repo": "clients",
+   "number": 18003,
+   "reviewed_sha": "047bbcacfd41d1633bdc7f0b61c99117d216e44c"
+  },
+  {
+   "repo": "clients",
+   "number": 18467,
+   "reviewed_sha": "bd388686be96f057e6822ca83148de7781f322f6"
+  },
+  {
+   "repo": "clients",
+   "number": 18633,
+   "reviewed_sha": "b87510ef3682ee404f18fea8dd563086759d3ba7"
+  },
+  {
+   "repo": "clients",
+   "number": 18803,
+   "reviewed_sha": "62d7b393ca5007df2fca47dc174e0dbe7f87dcf8"
+  },
+  {
+   "repo": "clients",
+   "number": 18956,
+   "reviewed_sha": "439075b563d4bdb08ca598183842f8f1de0b1f4f"
+  },
+  {
+   "repo": "clients",
+   "number": 19371,
+   "reviewed_sha": "c6ba849f4db9ea05e12c68618b3582a2623250df"
+  },
+  {
+   "repo": "clients",
+   "number": 19593,
+   "reviewed_sha": "5da95700f9e57314e42d0127daa5ba5b1abdfaa9"
+  },
+  {
+   "repo": "clients",
+   "number": 19634,
+   "reviewed_sha": "10fa1bcb201aef748685b00eeb42a5dc1bae87a2"
+  },
+  {
+   "repo": "clients",
+   "number": 20589,
+   "reviewed_sha": "f320b7dcb85b6ebdba48a6e331ecc188b29c3aa2"
+  },
+  {
+   "repo": "clients",
+   "number": 20603,
+   "reviewed_sha": "689a29d2093679eea34d4664487381386575ffe8"
+  },
+  {
+   "repo": "clients",
+   "number": 21313,
+   "reviewed_sha": "4e6dd5e2f8791ec01f36f06793e6c8ac5cfefb44"
+  },
+  {
+   "repo": "clients",
+   "number": 21836,
+   "reviewed_sha": "2be04bfbdb4b65b5c5ca4ff2c3a41b7ceb3919e0"
+  },
+  {
+   "repo": "clients",
+   "number": 22253,
+   "reviewed_sha": "4cd49cb81fb7a3cad15ccf47b9b653df56ddfddf"
+  },
+  {
+   "repo": "clients",
+   "number": 23222,
+   "reviewed_sha": "de376e5d75164a05e65af9e30fcf2b6e0f34fc08"
+  },
+  {
+   "repo": "clients",
+   "number": 23392,
+   "reviewed_sha": "f3bfdf988e01ee0d9bba242b6e55c6d1122a372b"
+  },
+  {
+   "repo": "clients",
+   "number": 23803,
+   "reviewed_sha": "bd3c4596b0338a998bf2ed47fb2d1c3b175b7dc6"
+  },
+  {
+   "repo": "clients",
+   "number": 24393,
+   "reviewed_sha": "e10d5b007c7101da225e2779fc4565bcff8be3ee"
+  },
+  {
+   "repo": "clients",
+   "number": 24431,
+   "reviewed_sha": "15f670766924caab5333e370d1d6636efeff9fda"
+  },
+  {
+   "repo": "clients",
+   "number": 24964,
+   "reviewed_sha": "1196aaab5f07d2bbed161a4e334381628c1a8a9c"
+  },
+  {
+   "repo": "server",
+   "number": 7413,
+   "reviewed_sha": "39f73c7087500fe762919147c3fe39e080de447f"
+  },
+  {
+   "repo": "server",
+   "number": 7568,
+   "reviewed_sha": "9a39d217fb643d2df38b0a18931616239cda700c"
+  },
+  {
+   "repo": "server",
+   "number": 7659,
+   "reviewed_sha": "63565aeac9f0cedf6c79f4814b1947399417e4a6"
+  },
+  {
+   "repo": "server",
+   "number": 8365,
+   "reviewed_sha": "d5aad1892ef00c5bfb27749fb8063aac793acfb7"
+  },
+  {
+   "repo": "server",
+   "number": 8443,
+   "reviewed_sha": "c1ea428a8ead048ae4a855789d3e7ef588263314"
+  },
+  {
+   "repo": "server",
+   "number": 8834,
+   "reviewed_sha": "52da87cde6a5ade61af31664e8462766eebd49f5"
+  }
+ ],
+ "task": [
+  {
+   "id": "CL-1285",
+   "start": {
+    "clients": "f1247a86a0294ae30df58bdce40b19642fd13895",
+    "server": "3e79593151787eb94853cb29420530d32f9b543c",
+    "sdk-internal": "fe3cd4661edbdf4513a0d11528754fba88cff320"
+   },
+   "merged": [
+    "clients#21913"
+   ]
+  },
+  {
+   "id": "PM-40132",
+   "start": {
+    "clients": "a8237e9a06197bcdd01fb2793c4dbddd9aa4aac6",
+    "server": "341acc9d3d8988cec8fe05debfa6d557cf5ab749",
+    "sdk-internal": "6238472451e4fa7b5c592b4b24a84e950a258957"
+   },
+   "merged": [
+    "clients#24763"
+   ]
+  },
+  {
+   "id": "PM-41313",
+   "start": {
+    "clients": "5949ae5afb29550d05df92d46eabef8e1fc42397",
+    "server": "4b877ba7706d664cf7fd80c44c477c03e3b7ebca",
+    "sdk-internal": "cf7ad6543177fbba3d59b37cc8d4b3b41870f252"
+   },
+   "merged": [
+    "clients#22204"
+   ]
+  },
+  {
+   "id": "PM-42403",
+   "start": {
+    "clients": "57e52fcc2fdfe4ed80df83a382f7d1e02958a850",
+    "server": "56cad4a5ee11125e70cbbcd955637abfabf39052",
+    "sdk-internal": "f8b8f3b3241a2ac003aecfc005eb95043edfca3e"
+   },
+   "merged": [
+    "clients#23879"
+   ]
+  },
+  {
+   "id": "PM-38780",
+   "start": {
+    "clients": "19bb817aa39f1f2b90b74238fc2158493e25d45d",
+    "server": "76739499a8a80c6baa217b9ccdb682948ce9fe3b",
+    "sdk-internal": "b17fd82313f5351b6a92b01101ec4322822c3932"
+   },
+   "merged": [
+    "clients#23243"
+   ]
+  },
+  {
+   "id": "PM-45443",
+   "start": {
+    "clients": "997bf3b2c43c069aaf25cd1d8150ceb95b66fc79",
+    "server": "fe0d31d6ec22064ee71122e8b2565e1fa6a9b314",
+    "sdk-internal": "d9119f7af71bce0543b571bf000e18a67ad362ee"
+   },
+   "merged": [
+    "clients#24183"
+   ]
+  },
+  {
+   "id": "PM-44303",
+   "start": {
+    "clients": "f765710c50a46e670638b207dfaffb69b0940ea2",
+    "server": "e762ac817efba25a048e76ed3f7f59ddc1edd4ba",
+    "sdk-internal": "b2b509c9feb656ab725a1fd0e630252c6f96fd2f"
+   },
+   "merged": [
+    "sdk-internal#1540",
+    "clients#23552",
+    "sdk-internal#1543",
+    "server#8493"
+   ]
+  },
+  {
+   "id": "PM-41503",
+   "start": {
+    "clients": "9075e28d61cd80fe398c044c77742fe92439dac2",
+    "server": "14ad8df78b4885985aa603010e5b59af8829c533",
+    "sdk-internal": "fbd21679c1c3690cba424ad3dbb0ba662eb9863e"
+   },
+   "merged": [
+    "server#8159",
+    "sdk-internal#1363",
+    "clients#22333"
+   ]
+  },
+  {
+   "id": "PM-42963",
+   "start": {
+    "clients": "acfad8e5ca93da618e0bf06799bc243c7bdb4038",
+    "server": "4c664a94e255e3906a6f66a0dc9cb86364cbb21f",
+    "sdk-internal": "752729a9629c333d0292034a0b2c21d4a72f45f4"
+   },
+   "merged": [
+    "sdk-internal#1458",
+    "clients#23046",
+    "clients#23220"
+   ]
+  },
+  {
+   "id": "PM-40623",
+   "start": {
+    "clients": "af54199e449cafe33d591b06aa02dd361ba6cab0",
+    "server": "6798f54bd8fbb5ea2b3aa7ca376d13eebe2679fb",
+    "sdk-internal": "4e9fed51b6c7ec2c99666e23ad78895de6f440ff"
+   },
+   "merged": [
+    "server#8046",
+    "server#8058",
+    "clients#22054"
+   ]
+  },
+  {
+   "id": "PM-41073",
+   "start": {
+    "clients": "83146b39dfe99eed2eb1c9c3a580205e3a10aa49",
+    "server": "883fd9045801d61ca32d44c54028e4527ac4b76d",
+    "sdk-internal": "eb825d59e24605487d2b8c06286ded0f103a4990"
+   },
+   "merged": [
+    "sdk-internal#1353",
+    "clients#22245",
+    "sdk-internal#1518"
+   ]
+  },
+  {
+   "id": "SM-2133",
+   "start": {
+    "clients": "f0925f1e502e3b579874353c0492b21780fe773f",
+    "server": "11256db0d12083fd7746cf87b4d8210892f720a5",
+    "sdk-internal": "56c7617b23501af70221094cdee59e10b2a9d8d2"
+   },
+   "merged": [
+    "clients#24876",
+    "clients#24922",
+    "clients#24936"
+   ]
+  }
+ ],
+ "planning": [
+  {
+   "id": "PM-46036",
+   "start": {
+    "clients": "258039a788566cb26200dcc507dfae61b3d5e38e",
+    "server": "a8072271ae05f111a53db4f40d4d659acef0d1df",
+    "sdk-internal": "47f3a7f781551e4d2d6b1312ff659ac7d2717704"
+   },
+   "merged": [
+    "clients#24240",
+    "clients#24241",
+    "clients#24249",
+    "clients#24277",
+    "sdk-internal#1705",
+    "clients#24305",
+    "clients#24307"
+   ]
+  },
+  {
+   "id": "PM-39259",
+   "start": {
+    "clients": "75a00686085407fd8fc01f295f19d416eb683a4c",
+    "server": "2b9945ab12029fd3a93ac74417e1f6f6677656fc",
+    "sdk-internal": "19fc677496840a5e84d0cc2d3a671b49815b2b9c"
+   },
+   "merged": [
+    "sdk-internal#1223",
+    "clients#21706",
+    "clients#21707",
+    "clients#21708",
+    "clients#21709",
+    "clients#21711",
+    "clients#21712",
+    "clients#21713",
+    "clients#21729"
+   ]
+  },
+  {
+   "id": "PM-43033",
+   "start": {
+    "clients": "c6c5deb3e705d1ce0e3c4c49d563f40733f6a2e8",
+    "server": "c40a93e1448f7cbcf7881957749b1c57e99039c7",
+    "sdk-internal": "2f761f9e6b8eb7b08938bc29bab6f58e8ff1625a"
+   },
+   "merged": [
+    "server#8593",
+    "server#8693",
+    "server#8696",
+    "server#8759",
+    "sdk-internal#1688",
+    "server#8795"
+   ]
+  },
+  {
+   "id": "PM-39182",
+   "start": {
+    "clients": "859df38bf5b36733ef78000ff99a01fadf29f452",
+    "server": "a7e94803d1cf237ccd4de5a2a0b9493256415170",
+    "sdk-internal": "dfc9bd7147fa76408fa06f90aa07571de22a1313"
+   },
+   "merged": [
+    "clients#21325",
+    "clients#21326",
+    "clients#21327",
+    "clients#21328",
+    "clients#21329",
+    "clients#21330",
+    "clients#21331",
+    "clients#21332",
+    "clients#21333",
+    "clients#21334",
+    "clients#21515"
+   ]
+  },
+  {
+   "id": "PM-35083",
+   "start": {
+    "clients": "a6852bdaecfae7d5b4feb9927f59462c35668b40",
+    "server": "514d8a1978dfb96a13e9bc3dbda57168c7f4f1c2",
+    "sdk-internal": "52b4b60b9f6c18854d8ca46734bfe4a57fe2b60c"
+   },
+   "merged": [
+    "clients#19698",
+    "clients#20589",
+    "clients#20689",
+    "sdk-internal#1099",
+    "sdk-internal#1103",
+    "server#7687"
+   ]
+  },
+  {
+   "id": "PM-30144",
+   "start": {
+    "clients": "ef7b66ad0d67233a462946f55197a129df7b92be",
+    "server": "25eface1b9ebee3d6b86e51532ccbbc49c79cb08",
+    "sdk-internal": "0a9599e820005b4d608cbc311700ede418f4d671"
+   },
+   "merged": [
+    "sdk-internal#620",
+    "clients#18285",
+    "server#6820",
+    "sdk-internal#677",
+    "sdk-internal#678",
+    "sdk-internal#679",
+    "sdk-internal#680",
+    "sdk-internal#682",
+    "sdk-internal#684",
+    "sdk-internal#685",
+    "sdk-internal#686",
+    "sdk-internal#687",
+    "sdk-internal#697",
+    "sdk-internal#698",
+    "sdk-internal#703",
+    "sdk-internal#779",
+    "clients#19084"
+   ]
+  },
+  {
+   "id": "flag-Pm30110SdkSendsApi",
+   "start": {
+    "clients": "afe3242db869225fe7b167e07c0ad2a4c08a2112",
+    "server": "409cab31f56b54e398e97133bff59d2b877d78ca",
+    "sdk-internal": "92bfeaa8e793d582a9363c688530535520f62813"
+   },
+   "merged": [
+    "clients#20170",
+    "clients#22203",
+    "clients#22321",
+    "clients#22672",
+    "clients#22923",
+    "clients#23046",
+    "clients#23060",
+    "clients#23714",
+    "clients#23913",
+    "clients#24228"
+   ]
+  }
+ ]
+}
