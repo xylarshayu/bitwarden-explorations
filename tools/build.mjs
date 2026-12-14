@@ -289,7 +289,10 @@ function render(slug) {
   need(/<span class="topbar-spacer"><\/span>/, "the top bar");
   need(/<\/main>\s*<footer class="plan-footer">/, "the end of main");
   need(/<div class="plan-masthead">/, "the masthead");
-  html = html.replace(/href="([a-z0-9-]+)\.md(#[^"]*)?"/g, (m, s, hash) => (has(s) ? `href="../${s}/index.html${hash || ""}"` : m));
+  html = html.replace(/href="([a-z0-9-]+)\.(?:md|html)(#[^"]*)?"/g, (m, s, hash) => (has(s) ? `href="../${s}/index.html${hash || ""}"` : m));
+  // The renderer may write a link to another page as slug.md or slug.html. Either way it has to become ../slug/index.html.
+  const flat = html.match(/href="[a-z0-9-]+\.(?:md|html)[#"]/g);
+  if (flat) problems.push(`${slug}: ${flat.length} links to other pages were left in a form that does not resolve on the site, for example ${flat[0]}`);
   const i = slugs.indexOf(slug);
   html = html.replace(/<span class="topbar-spacer"><\/span>/, (m) => `${m}${topNav(i)}`);
   const head = statusLine(read(slug)) + (i < 0 ? `<p class="setnav-progress" data-setnav-progress></p>` : "");
