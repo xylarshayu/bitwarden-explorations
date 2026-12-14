@@ -180,28 +180,12 @@ Inside the skills the labels are finer: `[measured]`, `[examples]` (several cons
 
 <!-- chapter: Judgment calls -->
 
-These choices shaped the skills. Each has a recommendation; change any of them and the skills change with it.
+These choices shaped the skills. Change any of them and the skills change with it.
 
-```questions
-# Should pull request numbers appear in the skills at all?
-default: Yes, only as examples of a pattern done well, and never beside a negative statement.
-option: No pull request numbers anywhere
-# Should the skills publish the places where practice differs from a written rule?
-default: Yes, in neutral wording with the count, and with a clear statement of which one to follow.
-option: Leave those tables out
-# Should the security classes page carry examples?
-default: No. It describes what to look for and gives counts only.
-option: Add examples of findings that were raised and fixed
-# Should the evaluation answer key be published?
-default: No. It says what was wrong with individual pull requests. The list of items and the way to rebuild the key are published.
-option: Publish it
-# Should projects outside Bitwarden be named where the planning skill cites them?
-default: No. The claims are about a pattern, and the label says the evidence is from elsewhere.
-option: Name and link each case
-# The planning skill did not beat the baseline in its evaluation. Should it be published?
-default: Yes, with the result stated beside it, as now. Seven efforts are too few to call it useless, and its content is the evidence either way.
-option: Hold it back until it is tested on more efforts
-# The review skill finds no more than the baseline. Should it be published?
-default: Yes, with the result stated. It is the same recall with fewer findings, and it carries the phrasing and the security classes.
-option: Fold its useful parts into the task skill and drop it
-```
+- **Pull request numbers:** they appear only as examples of a pattern done well, and never beside a negative statement.
+- **Where practice differs from a written rule:** published, in neutral wording with the count, and with a clear statement of which one to follow.
+- **The security classes page:** it describes what to look for and gives counts only, with no examples of single findings.
+- **The evaluation answer key:** not published, because it says what was wrong with individual pull requests. The list of items and the way to rebuild the key are published.
+- **Projects outside Bitwarden:** not named where the planning skill cites them. The claims are about a pattern, and the label says the evidence is from elsewhere.
+- **The planning skill:** published although it did not beat the baseline, with the result stated beside it. Seven efforts are too few to call it useless, and its content is the evidence either way.
+- **The review skill:** published although it finds no more than the baseline, with the result stated. It is the same recall with fewer findings, and it carries the phrasing and the security classes.
