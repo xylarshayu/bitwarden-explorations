@@ -30,6 +30,15 @@ Once a diff exists, `--base origin/main` in place of `--paths` gives the same re
 - **Shared code is where this bites.** `[measured]` Changes owned only by `@bitwarden/team-platform-dev`, which owns most of the shared layer, merged in 26 hours with 74% approved in one round. The same team's code changed together with another team's took 161 hours and 33%, and the gap holds in each size band from 51 to 1,000 lines (40 hours against 89, 40 against 148, 156 against 316).
 - **So when a change is over about 200 lines and touches two teams, cut it by owner.** `[judgment]` The default is then two pull requests, each reviewable by one team alone. Keep them together only when neither half compiles or passes tests without the other, and then say so in the description. A small change may cross two teams as one pull request.
 - **Design first, ownership second.** `[judgment]` Count owners to plan the review, not to choose the design. If the right home for the code is a shared library or another team's module, put it there and plan for that team's review. Code kept in the wrong place to stay with one team gets moved in review.
+- **Read what was last asked for in those files.** `[judgment]` Before the first line of code, list the last few merged pull requests that touched the files you plan to change, and read their review comments. The number at the end of each subject line is the pull request:
+
+  ```
+  git log --format='%h %ad %s' --date=short -8 origin/main -- <path>
+  gh api repos/bitwarden/clients/pulls/<number>/comments --jq '.[] | "\(.path): \(.body)"'
+  ```
+
+  You are looking for what reviewers asked the last author to change in this area, and which automated findings they accepted or dismissed. Not measured: no count here says this lowers review rounds. It costs minutes and it is specific to the files, which general rules are not.
+- **For a problem that is not Bitwarden's alone, look outside before designing.** `[judgment]` A build tool move, a browser or operating system quirk, a packaging change: other open-source projects on the same stack have usually met it. Find two or three that match narrowly (same framework, same target, similar size), read the pull request where they did it and the issues opened afterwards, and bring back what broke for them. Say in the description which projects you looked at. Not measured.
 
 ### 2. How big, and what goes first
 
