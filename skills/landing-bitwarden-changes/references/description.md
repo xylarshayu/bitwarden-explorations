@@ -46,7 +46,16 @@ Keep the template's headings. Add these under the objective. Leave out any that 
 - Skip: <generated files, snapshots>
 
 ## Testing
-- <What was run, on which client, with the flag off and on>
+| Case | Result |
+|---|---|
+| <the change, on which client and version, flag on> | <what happened> |
+| <the same with the flag off> | <unchanged from before> |
+| <a case that must still pass, or must still fail> | <result> |
+
+- Fails without the change: <the new test that goes red when the fix is removed>
+- To check it yourself: <build or branch>, <browser or operating system and version>, <steps>, <what you should see>
+- Looked for and not found: <for example, no identifier in the new log line>
+- Evidence: <before and after screenshots, a short recording for a flow, or an exported file or log line when nothing is visible>
 - Not tested: <what could not be verified, and why>
 
 ## Left out
