@@ -18,7 +18,7 @@ repo: contributing-docs https://github.com/bitwarden/contributing-docs/blob/07fb
 | --- | --- | --- |
 | `landing-bitwarden-changes` | One piece of work, from ticket to the day after merge | Review time follows the number of teams that must approve a change as well as its size, so know the owners before writing and cut by owner when you cut |
 | `reviewing-bitwarden-changes` | Reviewing a pull request, or your own diff before asking for review | Review comments are about the lines shown; reverts come from what is not shown, so read for that first |
-| `planning-bitwarden-work` | Work that takes more than three pull requests, two teams, two repositories or a release boundary | Open with a pull request that does nothing, then go one owner and one layer at a time, each step shippable and undoable |
+| `planning-bitwarden-work` | Work that takes more than three pull requests, two teams, two repositories or a release boundary. On request only since 16 December 2026: it does not load by itself | Open with a pull request that does nothing, then go one owner and one layer at a time, each step shippable and undoable |
 
 ```diagram title="Where each skill applies"
 flowchart LR

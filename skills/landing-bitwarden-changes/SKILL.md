@@ -8,7 +8,7 @@ metadata:
 
 # Landing a change in Bitwarden's repositories
 
-Unofficial. **Status: read from code, not run.** Built from public pull requests, reviews and commits, 14 December 2025 to 14 December 2026, with the repositories read at clients `707d337e0a`, server `98d3ed2bdc`, sdk-internal `3bc960095e`, contributing-docs `07fbe909cc`. Nothing here comes from inside the company. `references/evidence.md` says how each number was counted and what it cannot show.
+Unofficial. **Status: read from code, not run.** Built from public pull requests, reviews and commits, 14 December 2025 to 14 December 2026, with the repositories read at clients `707d337e0a`, server `98d3ed2bdc`, sdk-internal `3bc960095e`, contributing-docs `07fbe909cc`. Nothing here comes from inside the company. `references/evidence.md` says how each number was counted and what it cannot show. `references/proof.md`, added on 16 December 2026, comes from a second reading at clients `eba2650246` and contributing-docs `db2ae7de94`, and says so at its top.
 
 **What this is for.** The repositories already tell an agent how to write the code: `.claude/CLAUDE.md`, `.claude/rules/` and skills such as `writing-client-code`, `writing-server-code` and `create-pull-request`. Follow those. This skill covers the decisions they leave open: how big, how many owners, in what order, behind what flag, with what description, and what to do when review or CI pushes back.
 
@@ -38,7 +38,6 @@ Once a diff exists, `--base origin/main` in place of `--paths` gives the same re
   ```
 
   You are looking for what reviewers asked the last author to change in this area, and which automated findings they accepted or dismissed. Not measured: no count here says this lowers review rounds. It costs minutes and it is specific to the files, which general rules are not.
-- **For a problem that is not Bitwarden's alone, look outside before designing.** `[judgment]` A build tool move, a browser or operating system quirk, a packaging change: other open-source projects on the same stack have usually met it. Find two or three that match narrowly (same framework, same target, similar size), read the pull request where they did it and the issues opened afterwards, and bring back what broke for them. Say in the description which projects you looked at. Not measured.
 
 ### 2. How big, and what goes first
 
@@ -85,6 +84,7 @@ Most changes carry no flag: about one merged pull request in seven names one. `[
 - **Bring tests with any feature or fix over 50 lines.** `[measured]` 77% of such changes at 51 to 200 lines carry tests, 87% to 98% above that.
 - **Tests in the diff did not separate reverted work from the rest.** `[measured]` 46% of reverted pull requests had tests, 52% of the others. A testing note in the description did not either: 8% of all descriptions have one, and 3 of 41 reverted ones did.
 - **So verify by running, and write down what you ran.** `[judgment]` The history cannot show that this helps, because too few descriptions say what was run. The reason is what reverts were about: of the 60 in the three repositories, nine broke a build or a CI job and ten changed behaviour nobody meant to change. Run each client the change touches (web, browser extension, desktop, CLI), with the flag off and on, against existing data.
+- **For a fix, see the reproducing test fail before you trust it.** `[written]` `[examples]` In a separate checkout, put the source files back to the base, keep the new tests and run them: the same assertion must fail there for the expected reason and pass at the head. A failure to compile or to set up is inconclusive. Tests that guard nearby behaviour should pass on both sides: list them apart. The repository's own skill for end-to-end tests requires the failing run for a bug fix, and about 1% of the year's descriptions report one. `references/proof.md`.
 
 ### 6. Open as a draft, clear the automated review, then mark ready
 
@@ -97,7 +97,7 @@ Most changes carry no flag: about one merged pull request in seven names one. `[
 Descriptions rated good by readers who could not see the outcome were approved in one round 45% of the time; weak ones 19% (173 pull requests, blind rating). `[measured]` Length did not matter; content did. Beyond the repository template, include:
 
 1. **Why**, not only what (one round 45% with, 23% without).
-2. **How it was tested**, and what was not. `[judgment]` Only 8% of descriptions say. Among the 173 rated blind, the 43 that did were approved in one round more often (47% against 37%) but were not faster and drew as many change requests, and the revert counts are too few to say anything (one revert among 214). Write it because the reviewer needs it, not because the numbers reward it. Give it a shape a reader can check without reading the code: the cases you ran against what happened (flag off included), the test that fails without the change, steps a stranger can follow on a named build and platform, the evidence itself, and what you looked for and did not find. The template is in `references/description.md`.
+2. **How it was tested**, and what was not. `[judgment]` Through 15 December 2026, 458 of 5,286 descriptions (8.7%) matched the rule for a testing section (a heading or a line label), rising from 2.7% of those opened in January to 23.4% in December to the 15th. Among the 173 rated blind, the 43 that said how they tested were approved in one round more often (47% against 37%) but were not faster and drew as many change requests, and a second count over the whole year found no effect on change requests or hours either, so no speed benefit is established. Write it because a short test note lets a reviewer reproduce the result, and because filling it in is how you find what you did not run. Give it a shape a reader can check without reading the code: the claim in one sentence; the cases you ran, with what was observed on the target branch and on yours (each flag state as its own row); for a fix, which tests fail without it; what it ran on; steps a stranger can follow; what was not checked. `references/proof.md` has the block and the rules that make it checkable.
 3. **What is left out** and where it will land (change requests 11% with, 18% without).
 4. **A guide for each reviewing team:** which files are theirs, what to skip, what is moved unchanged (change requests 7% with, 17% without).
 5. **The flag name and the flag-off behaviour.**

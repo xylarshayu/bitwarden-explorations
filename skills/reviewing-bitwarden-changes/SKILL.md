@@ -8,7 +8,7 @@ metadata:
 
 # Reviewing a change in Bitwarden's repositories
 
-Unofficial. **Status: read from code, not run.** Built from public pull requests and review comments, 14 December 2025 to 14 December 2026, with the repositories read at clients `707d337e0a`, server `98d3ed2bdc`, sdk-internal `3bc960095e`, contributing-docs `07fbe909cc`. Nothing here comes from inside the company. `references/evidence.md` says how each number was counted.
+Unofficial. **Status: read from code, not run.** Built from public pull requests and review comments, 14 December 2025 to 14 December 2026, with the repositories read at clients `707d337e0a`, server `98d3ed2bdc`, sdk-internal `3bc960095e`, contributing-docs `07fbe909cc`. Nothing here comes from inside the company. `references/evidence.md` says how each number was counted. The two sentences on tests that fail without a fix, added on 16 December 2026, come from a second reading at clients `eba2650246`.
 
 **The idea in one paragraph.** Review comments in this project are mostly about what is on the screen: correctness of the lines shown, naming, API shape, cleanup. What later got reverted was mostly something else: a behaviour change nobody stated, a broken build on a target nobody ran, a change that met an older client or server, a change that landed at the wrong time. In 20 cases a security fix followed a change to the same files whose review had already raised a security point; in none had that review named the defect later fixed. So this skill puts the questions about what is not on the screen first, and the line comments last.
 
@@ -72,7 +72,7 @@ Two moves first, because they find what reading the diff alone does not:
 Then the code itself. The shares are of asks from people, in a hand-coded sample of 840 asks. `[measured, hand-coded sample]` The order is the order to check in, not a ranking by share:
 
 - **Correctness** of the lines shown (13% of asks from people).
-- **Tests** (6%): do they assert the behaviour the description claims, including the flag-off case, or only that the code runs?
+- **Tests** (6%): do they assert the behaviour the description claims, including the flag-off case, or only that the code runs? For a fix, if the description does not say which assertion fails without it and why, ask, or check it yourself: a compile or setup failure shows nothing. A test that guards behaviour the change keeps is a control, and should pass both ways. `landing-bitwarden-changes/references/proof.md` has what a checkable testing section contains.
 - **Direction and placement:** current patterns and existing helpers, and where the code lives. See `landing-bitwarden-changes/references/direction.md`. Ask for a migration to be split out, not added.
 - **API design and naming** (9% and 11%). On shared code these are the main asks, and worth being exact about: a name in a shared library is paid for by every team.
 - **Leftovers** (8%): dead code, debug output, comments that narrate history or how the change was made.

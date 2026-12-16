@@ -40,6 +40,8 @@ Every set is split in two by a rule fixed before any miss was read: an item is `
 
 For the task set the rule was fixed after the first totals per item had been seen, but before any output or judge note was read.
 
+Version 3 was not revised from misses at all. It adds pages from new reading, and its one revision was a fact-check of those pages against the code and the public record, written before the first version 3 scores existed.
+
 ## Judging
 
 A separate session scores each pair. It sees the two outputs labelled X and Y in an order fixed by a hash of the item and run, never the arm names.
@@ -91,6 +93,8 @@ node run.mjs --runs 2
 - **Some task statements hint at the answer.** No statement names a flag, but two (PM-40132, PM-41313) state a rollout need that points toward gating, and several name the repositories involved. Both arms get the same text. The statements are in `cases/` to be judged for this.
 - **The reverts reading saw the held-out reverts.** The counts of why changes were reverted, which the review skill leans on, include the 11 reverted items in the review set. That favours the skill arm on those items.
 - **The author of the skills saw a summary of the review answer key** while finishing the review skill, and removed two phrasings that echoed it. The task and planning answer keys were built by a separate session and were not read while those skills were written; the author saw their format and one task item's entry afterwards, while building this harness. For the revisions, the author then read the answer keys and judge notes of the `dev` halves only.
+- **Version 3's reading was not blind to the held-out set.** The reading for the seven pages added in version 3 covered the public history of one planning item, and the first text measured cited one pull request from each of two more items. Those two citations were removed before the second measurement. `results.md` names the items and gives the scores with them left out. Since then, every pull request number cited in a skill page is checked against the hold-out rule and against every answer file.
+- **Version 3's new pages are mostly outside what these tests ask for.** The items ask for a review or a plan. Pages about proving, finishing and describing a change are seldom opened in such a run, so the version 3 scores say little about them.
 - **One model family** wrote the skills, did the work and judged it. A judge from another family would be a better check.
 - **Small numbers.** 26, 12 and 7 items, two runs each. Differences of a few points are noise.
 - **Plans are judged, not executed.** Nothing here shows that code written under the skill is better, only that the cut, order and stated risks are closer to what worked.

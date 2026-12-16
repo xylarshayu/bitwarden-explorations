@@ -1,6 +1,6 @@
 # The description
 
-**Status: read from code, not run.** Public pull request history from 14 December 2025 to 14 December 2026, with the repositories read at clients `707d337e0a`, server `98d3ed2bdc`, sdk-internal `3bc960095e`, contributing-docs `07fbe909cc`. `evidence.md` has the links and the method.
+**Status: read from code, not run.** Public pull request history from 14 December 2025 to 14 December 2026, with the repositories read at clients `707d337e0a`, server `98d3ed2bdc`, sdk-internal `3bc960095e`, contributing-docs `07fbe909cc`. The Testing block in the skeleton and the last three examples come from a second reading on 16 December 2026 at clients `eba2650246`. `evidence.md` has the links and the method for both.
 
 Each repository has a pull request template (`.github/PULL_REQUEST_TEMPLATE.md`) with a tracking link, an objective and a place for screenshots. 95% of merged pull requests keep its sections. This page is about what goes in beyond the template, because that is what separated easy reviews from long ones.
 
@@ -29,7 +29,7 @@ Length did not predict anything: within a size band, objectives over 1,000 chara
 
 ## A skeleton
 
-Keep the template's headings. Add these under the objective. Leave out any that do not apply.
+Keep the template's headings. Add these under the objective. Leave out any that do not apply. The Testing block is explained in `proof.md`, with the rules that make it checkable; a small change gives the result, the command that produced it and the one gap that matters.
 
 ```
 ## Objective
@@ -46,17 +46,17 @@ Keep the template's headings. Add these under the objective. Leave out any that 
 - Skip: <generated files, snapshots>
 
 ## Testing
-| Case | Result |
-|---|---|
-| <the change, on which client and version, flag on> | <what happened> |
-| <the same with the flag off> | <unchanged from before> |
-| <a case that must still pass, or must still fail> | <result> |
+**Claim:** <one sentence: what is true after this change that was not true before. Or: "No behaviour change.">
 
-- Fails without the change: <the new test that goes red when the fix is removed>
-- To check it yourself: <build or branch>, <browser or operating system and version>, <steps>, <what you should see>
-- Looked for and not found: <for example, no identifier in the new log line>
-- Evidence: <before and after screenshots, a short recording for a flow, or an exported file or log line when nothing is visible>
-- Not tested: <what could not be verified, and why>
+| # | Case | Before (the target branch at <sha>, usually `main`) | After (this branch at <sha>; with a flag, one row for off and one for on) | How checked |
+|---|---|---|---|---|
+| 1 | <the change, on which client> | <what was observed> | <what was observed> | unit / e2e / manual / command |
+| 2 | <the nearest case that must still work> | <what was observed> | <the same> | |
+
+- **Fails without the change:** <for a fix: which tests fail, for the expected reason, with the source change reverted, and the command; controls that pass on both sides listed apart>
+- **Run on:** <client and build type; browser or operating system with version; which server>
+- **To check it yourself:** <numbered steps from a named start state, each with what you should see>
+- **Not checked:** <each client, platform or path not run, with the reason>
 
 ## Left out
 - <Thing> , tracked in <ticket>
@@ -64,7 +64,7 @@ Keep the template's headings. Add these under the objective. Leave out any that 
 
 ## What good ones did
 
-- **Named the unchanged part of a large change.** "These files are byte-identical to the reviewed branch except the three listed": approved in half an hour at 5,000 lines (clients#24632).
+- **Named the unchanged part of a large change.** Every file except the strings file is byte-identical to the already reviewed branch, and the description says so: approved in half an hour at 5,000 lines (clients#24632).
 - **Grouped by area with an explicit "Left out" list,** on a 45-file port (server#8685).
 - **Stated merge order, a behaviour table by condition, and a table of which test covers which case;** two teams approved without a question (clients#24924).
 - **Gave the deploy order and a manual test matrix** for client work waiting on a server endpoint (clients#23390).
@@ -73,6 +73,9 @@ Keep the template's headings. Add these under the objective. Leave out any that 
 - **Named invariants later work must keep** in a notes-for-reviewers section (server#7827).
 - **Stated a known trade-off** up front instead of leaving it to be found (server#8870).
 - **Gave the exact run command, the services needed and repeat-run results** for end-to-end tests (clients#24965).
+- **Put the observed values in a table of cases** (clients#24364) **and showed the old behaviour beside the new** (clients#25146), so the reviewer could check each row.
+- **Said that each new unit test fails without its change,** and that the end-to-end test passes on `main` too and so guards the behaviour without reproducing the failure (clients#25311).
+- **Listed what was not checked** (clients#24967, clients#23801).
 
 ## What goes wrong
 

@@ -8,7 +8,7 @@ Three agent skills. A skill is a folder of instructions that a coding agent load
 | --- | --- | --- |
 | [`landing-bitwarden-changes`](landing-bitwarden-changes/SKILL.md) | Taking one piece of work from ticket to after merge | How the work is cut, whether it gets a flag, what the description says, what to do when review or CI pushes back |
 | [`reviewing-bitwarden-changes`](reviewing-bitwarden-changes/SKILL.md) | Reviewing a pull request, or your own diff before marking it ready | The order of reading: effects outside the diff first, lines last |
-| [`planning-bitwarden-work`](planning-bitwarden-work/SKILL.md) | Planning work that takes more than three pull requests, two teams, two repositories or a release boundary | The sequence, the rollout windows, what is written down, and when to stop and re-plan |
+| [`planning-bitwarden-work`](planning-bitwarden-work/SKILL.md) | Planning work that takes more than three pull requests, two teams, two repositories or a release boundary. On request only since 16 December 2026: it does not load by itself | The sequence, the rollout windows, what is written down, and when to stop and re-plan |
 
 [`AGENTS.md`](AGENTS.md) is a one-page digest of all three for tools that read a single instructions file. [`docs/skills.md`](../docs/skills.md) is a longer page for people: what each set does, the practices that carry the most weight, and what the evaluations showed.
 

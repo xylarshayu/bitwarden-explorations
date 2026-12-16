@@ -1,6 +1,6 @@
 # Working in Bitwarden's public repositories: the short version
 
-A digest of the three skills in this folder, for agents and tools that read one file. Unofficial, built from a year of public pull request history (14 December 2025 to 14 December 2026) in `bitwarden/clients`, `bitwarden/server` and `bitwarden/sdk-internal`. Nothing here comes from inside the company. **Status: read from code, not run**, at clients `707d337e0a`, server `98d3ed2bdc`, sdk-internal `3bc960095e`, contributing-docs `07fbe909cc`. Numbers are for `clients` unless a line names the 22 multi-pull-request efforts, and times are medians; each skill labels the strength of its claims and its `references/evidence.md` says how the numbers were counted. The repositories' own agent files (`.claude/CLAUDE.md`, `.claude/rules/`, their skills) say how to write the code. Follow those first. This file covers what they leave open.
+A digest of the three skills in this folder, for agents and tools that read one file. Unofficial, built from a year of public pull request history (14 December 2025 to 14 December 2026) in `bitwarden/clients`, `bitwarden/server` and `bitwarden/sdk-internal`. Nothing here comes from inside the company. **Status: read from code, not run**, at clients `707d337e0a`, server `98d3ed2bdc`, sdk-internal `3bc960095e`, contributing-docs `07fbe909cc`. Numbers are for `clients` unless a line names the 22 multi-pull-request efforts, and times are medians; each skill labels the strength of its claims and its `references/evidence.md` says how the numbers were counted. The line on proof comes from a second reading on 16 December 2026 at clients `eba2650246`. The repositories' own agent files (`.claude/CLAUDE.md`, `.claude/rules/`, their skills) say how to write the code. Follow those first. This file covers what they leave open.
 
 ## Doing a change
 
@@ -12,12 +12,13 @@ A digest of the three skills in this folder, for agents and tools that read one 
 6. **No flag for a fix, a refactor without behaviour change, tests, tooling, or code nothing calls yet.** Say why in one line. Inside a feature that already has a flag, read that one; do not add another.
 7. **Write new code the way the code is moving; migrate old code in its own pull request.** Inside a feature, convert only the few lines you are already changing.
 8. **Run every client the change touches, flag off and on, and say what you ran.** Only 8% of descriptions do, too few to measure an effect, so this is judgment: of the 60 reverts in the three repositories, 9 broke a build or a CI job and 10 changed behaviour nobody meant to change.
-9. **Describe why, what is left out, which files belong to which reviewing team, the flag and its off behaviour, and merge order.** Descriptions rated good by blind readers were approved in one round 45% of the time, weak ones 19%.
-10. **Open as a draft, answer every automated finding (fix or decline with a reason), then mark ready** during the reviewers' working day, early in the week.
-11. **Batch fixes into one push.** Each push after an approval dismisses it: 29% of pull requests lost an approval that way.
-12. **Reply to every thread:** fixed, a reason for not changing, or a named follow-up.
-13. **Red checks on the first push are normal (76%).** Add the one change-type label the label check wants first, fix your own tests second, and check whether `main` is red before touching dependency advisories.
-14. **Watch for a day after merging.** Half of the reverts in `clients` came within 26 hours. Revert first, fix after.
+9. **Make the proof checkable.** A one-sentence claim; the cases you ran, with what was observed on the target branch and on yours; for a fix, which new tests fail with the change reverted; steps a stranger can follow; what was not checked. A testing section went from 3% of descriptions in January 2026 to 23% in December to the 15th. No speed benefit is established. INFERENCE: a short test note lets a reviewer reproduce the result.
+10. **Describe why, what is left out, which files belong to which reviewing team, the flag and its off behaviour, and merge order.** Descriptions rated good by blind readers were approved in one round 45% of the time, weak ones 19%.
+11. **Open as a draft, answer every automated finding (fix or decline with a reason), then mark ready** during the reviewers' working day, early in the week.
+12. **Batch fixes into one push.** Each push after an approval dismisses it: 29% of pull requests lost an approval that way.
+13. **Reply to every thread:** fixed, a reason for not changing, or a named follow-up.
+14. **Red checks on the first push are normal (76%).** Add the one change-type label the label check wants first, fix your own tests second, and check whether `main` is red before touching dependency advisories.
+15. **Watch for a day after merging.** Half of the reverts in `clients` came within 26 hours. Revert first, fix after.
 
 ## Reviewing a change
 
@@ -31,6 +32,8 @@ A digest of the three skills in this folder, for agents and tools that read one 
 8. **Approve your own files and say so** when another team owns the rest.
 
 ## Planning long work
+
+Only when someone asks for a plan of work that spans many pull requests. On finished efforts that this section was not built from, plans written with these rules scored a little below plans written without them (`evals/results.md`), so they are a checklist to consult on request, not a default.
 
 1. **Take the baseline first,** with the command that produced it, and pick a count that can only go down.
 2. **Open with a pull request that does nothing:** a scaffold, an interface, a flag or a benchmark. Never with everything.

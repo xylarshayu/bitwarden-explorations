@@ -42,6 +42,15 @@ About the hand-coded sample:
 - **Multi-pull-request efforts.** 22 efforts, 286 pull requests, read end to end for sequencing.
 - **Security review.** 14,370 review comments by people and 5,181 by the review bot were screened by keyword; 1,020 were read; 309 findings in 213 pull requests were classified by one reader.
 
+## The second reading, 16 December 2026
+
+The page `proof.md` comes from a second pass with a different question: what makes a change checkable, as opposed to quick to merge. The repositories were read at clients `eba2650246`, sdk-internal `01be1a51ae`, contributing-docs `db2ae7de94`, server `ec89a77253`. The same rules apply: public sources, aggregate counts, a pull request number only as an example of something done well, and only if it merged.
+
+- **Testing sections.** 5,975 pull requests created in `clients` from 16 December 2025 to 15 December 2026; 5,286 after bot accounts are removed. A description has a testing section when it has a heading such as "Testing", "Verification", "Test plan", "How to test", "QA notes" or "Steps to reproduce", or a line that starts with a label such as "Testing:" (template comments removed first). 458 have one (8.7%). By month created: 2.7% in January 2026, 10.8% in October, 17.8% in November, 23.4% in December to the 15th. The heading test has a few false positives and misses testing notes written as ordinary prose, so read the shares as accurate to about one point. The 8% in the first reading came from a different test over a window ending two days earlier; the two figures are close but are not the same count.
+- **The rare parts.** "Fails without the change" (about 1%) and a list of what was not checked (about 2%) are pattern matches over the same 5,286 descriptions, checked by reading the matches. They are lower bounds.
+- **What the best ones contain.** About 60 of the highest-scoring descriptions were read by hand and each was marked for eight elements (cases with results, old behaviour beside new, exact environment, steps, media, command output, a negative check, stated limits). The examples in `proof.md` are the merged ones among them, each opened again to confirm it shows what it is cited for.
+- **Effect on review.** 3,294 merged pull requests by people inside the organisation: a change request on 12.5% of those with a testing section and 10.5% of those without (the 95% interval on the difference is about plus or minus 5 points), with the sign flipping between size bands. Median hours to merge 109 against 94. Restricted to October to December 2026: 10.3% against 8.5%, 62 hours against 67. No effect either way can be claimed.
+
 ## What this cannot show
 
 - **Cause.** Everything here is an association in one year of history. Small pull requests may be quick because easy work is small. Where a confounder is known (size, team count), the comparison is made within a band, and the text says when an effect disappears.
@@ -67,6 +76,7 @@ These were plausible and did not hold, or held only in part. They are not recomm
 | Author notes on their own diff help large changes | No measurable effect; hard changes get more notes |
 | Following the direction of travel gets easier review | The opposite within the sample; such changes are larger |
 | A red first push hurts | No |
+| A testing section in the description speeds review | No measurable effect on change requests or hours, over the year or over its last three months. It is recommended for what it makes checkable, not for speed. |
 
 ## Reproducing
 
